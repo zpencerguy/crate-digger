@@ -3094,6 +3094,19 @@
     "track_count": 16
   },
   {
+    "id": 692,
+    "month": "2026-10",
+    "release_date": "2026-10-30",
+    "series": "ERA",
+    "title": "ERA 239 - Rebūke Studio Mix",
+    "uploader": "Rebūke",
+    "soundcloud_url": "https://soundcloud.com/rebukemusic/era-239-rebu-ke-studio-mix",
+    "tracklist_url": null,
+    "artwork_url": "https://i1.sndcdn.com/artworks-A8DyrjQN5mqzQfPH-9qogsA-t500x500.jpg",
+    "soundcloud_embed_html": "<iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2429145945&show_artwork=true\"></iframe>",
+    "track_count": 12
+  },
+  {
     "id": 230,
     "month": "2010-07",
     "release_date": "2010-07-12",
@@ -6201,6 +6214,19 @@
     "track_count": 0
   },
   {
+    "id": 690,
+    "month": "2026-10",
+    "release_date": "2026-10-28",
+    "series": "Only 100s",
+    "title": "October 2026 - Only 100s with The Aston Shuffle",
+    "uploader": "Only 100s",
+    "soundcloud_url": "https://soundcloud.com/itsonly100s/october-2026-only-100s-with-the-aston-shuffle",
+    "tracklist_url": null,
+    "artwork_url": "https://i1.sndcdn.com/artworks-elyN8yA8FdNlWYhM-hhEOHw-t500x500.jpg",
+    "soundcloud_embed_html": "<iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2427978495&show_artwork=true\"></iframe>",
+    "track_count": 0
+  },
+  {
     "id": 419,
     "month": "2022-09",
     "release_date": "2022-09-30",
@@ -8941,6 +8967,19 @@
     "tracklist_url": null,
     "artwork_url": "https://i1.sndcdn.com/artworks-gJOAPMvT4n9I3CU1-oPDokg-t500x500.jpg",
     "soundcloud_embed_html": "<iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2424407919&show_artwork=true\"></iframe>",
+    "track_count": 0
+  },
+  {
+    "id": 691,
+    "month": "2026-10",
+    "release_date": "2026-10-29",
+    "series": "XXX Radio",
+    "title": "XXX Radio #212",
+    "uploader": "Mau P",
+    "soundcloud_url": "https://soundcloud.com/realmaup/xxx-radio-212",
+    "tracklist_url": null,
+    "artwork_url": "https://i1.sndcdn.com/artworks-NrnIQmvTDoQtljaF-fzTfnw-t500x500.jpg",
+    "soundcloud_embed_html": "<iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2428810857&show_artwork=true\"></iframe>",
     "track_count": 0
   }
 ]
