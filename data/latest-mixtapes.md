@@ -6,32 +6,33 @@ Generated from tracked Crate Digger exports. `Release date` uses the exact publi
 
 | Release Date | Series | Tracks | Mixtape |
 | --- | --- | ---: | --- |
-| 2026-10-30 | ERA | 12 | [ERA 239 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-239-rebu-ke-studio-mix) |
-| 2026-10-29 | XXX Radio | 0 | [XXX Radio #212](https://soundcloud.com/realmaup/xxx-radio-212) |
+| 2026-11-06 | ERA | 13 | [ERA 240 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-240-rebu-ke-studio-mix) |
+| 2026-11-06 | XXX Radio | 0 | [XXX Radio #213](https://soundcloud.com/realmaup/xxx-radio-213) |
 | 2026-10-28 | Only 100s | 0 | [October 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/october-2026-only-100s-with-the-aston-shuffle) |
 | 2026-09-03 | Magic Tape | 0 | [MAGIC TAPE 134](https://soundcloud.com/themagician/magic-tape-134) |
 
 ### Tracklists
 
 <details>
-<summary>2026-10-30 - ERA - ERA 239 - Rebūke Studio Mix (12 tracks)</summary>
+<summary>2026-11-06 - ERA - ERA 240 - Rebūke Studio Mix (13 tracks)</summary>
 
-1. Rebūke - Greetings Earthlings [Extended Mix] ([Beatport](https://www.beatport.com/search?q=Rebu%CC%84ke+Greetings+Earthlings+%5BExtended+Mix%5D))
-2. Felipe Bravo - Noisy Neighbor (Original Mix) ([Beatport](https://www.beatport.com/search?q=Felipe+Bravo+Noisy+Neighbor+%28Original+Mix%29))
-3. Gustavo Lino - Cash (Original Mix) ([Beatport](https://www.beatport.com/search?q=Gustavo+Lino+Cash+%28Original+Mix%29))
-4. YRM - Uh! (Original Mix) ([Beatport](https://www.beatport.com/search?q=YRM+Uh%21+%28Original+Mix%29))
-5. HILLS (US) - Check It Out (Original Mix) ([Beatport](https://www.beatport.com/search?q=HILLS+%28US%29+Check+It+Out+%28Original+Mix%29))
-6. Revlow - Tonight (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Revlow+Tonight+%28Extended+Mix%29))
-7. Roland Clark, Amy Alexander - Feel It (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Roland+Clark%2C+Amy+Alexander+Feel+It+%28Extended+Mix%29))
-8. Gabss, Losing Stereo - Like That (Original Mix) ([Beatport](https://www.beatport.com/search?q=Gabss%2C+Losing+Stereo+Like+That+%28Original+Mix%29))
-9. Deniz Kabu, Anil Vardareli - Stronger To You (Instrumental) ([Beatport](https://www.beatport.com/search?q=Deniz+Kabu%2C+Anil+Vardareli+Stronger+To+You+%28Instrumental%29))
-10. Mason Flint - No Phones No Status (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Mason+Flint+No+Phones+No+Status+%28Extended+Mix%29))
-11. KASST, Final Request - Crossover (Original Mix) ([Beatport](https://www.beatport.com/search?q=KASST%2C+Final+Request+Crossover+%28Original+Mix%29))
-12. Sabura - Feel the Shift (Droplex Remix) ([Beatport](https://www.beatport.com/search?q=Sabura+Feel+the+Shift+%28Droplex+Remix%29))
+1. ATLAC - Little Closer (Original Mix) ([Beatport](https://www.beatport.com/search?q=ATLAC+Little+Closer+%28Original+Mix%29))
+2. Wheats - M.U.D (Original Mix) ([Beatport](https://www.beatport.com/search?q=Wheats+M.U.D+%28Original+Mix%29))
+3. Omy Cid, Ivax - No Sleep (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Omy+Cid%2C+Ivax+No+Sleep+%28Extended+Mix%29))
+4. Igor Zanga - Rich Girl (Original Mix) ([Beatport](https://www.beatport.com/search?q=Igor+Zanga+Rich+Girl+%28Original+Mix%29))
+5. Jake Bleu - Slide (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Jake+Bleu+Slide+%28Extended+Mix%29))
+6. Frazer, Nacho Padilla - Get Up (Original Mix) ([Beatport](https://www.beatport.com/search?q=Frazer%2C+Nacho+Padilla+Get+Up+%28Original+Mix%29))
+7. Baylee Brown - Frisky (Original Mix) ([Beatport](https://www.beatport.com/search?q=Baylee+Brown+Frisky+%28Original+Mix%29))
+8. Eric Reyes - Last Rodeo (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Eric+Reyes+Last+Rodeo+%28Extended+Mix%29))
+9. DJ Mandraks, Formalize - Next Level (Extended) ([Beatport](https://www.beatport.com/search?q=DJ+Mandraks%2C+Formalize+Next+Level+%28Extended%29))
+10. EdiP - Sober (Extended Mix) ([Beatport](https://www.beatport.com/search?q=EdiP+Sober+%28Extended+Mix%29))
+11. Weska, Sarah De Warren, SOLANCE - Overdrive (Original Mix) ([Beatport](https://www.beatport.com/search?q=Weska%2C+Sarah+De+Warren%2C+SOLANCE+Overdrive+%28Original+Mix%29))
+12. 8Kays, Leghet - See You Move (Extended Mix) ([Beatport](https://www.beatport.com/search?q=8Kays%2C+Leghet+See+You+Move+%28Extended+Mix%29))
+13. Kyparis - Higher (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Kyparis+Higher+%28Extended+Mix%29))
 </details>
 
 <details>
-<summary>2026-10-29 - XXX Radio - XXX Radio #212 (0 tracks)</summary>
+<summary>2026-11-06 - XXX Radio - XXX Radio #213 (0 tracks)</summary>
 
 _No tracks indexed yet._
 </details>
@@ -53,6 +54,8 @@ _No tracks indexed yet._
 
 | Release Date | Series | Tracks | Mixtape |
 | --- | --- | ---: | --- |
+| 2026-11-06 | ERA | 13 | [ERA 240 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-240-rebu-ke-studio-mix) |
+| 2026-11-06 | XXX Radio | 0 | [XXX Radio #213](https://soundcloud.com/realmaup/xxx-radio-213) |
 | 2026-10-30 | ERA | 12 | [ERA 239 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-239-rebu-ke-studio-mix) |
 | 2026-10-29 | XXX Radio | 0 | [XXX Radio #212](https://soundcloud.com/realmaup/xxx-radio-212) |
 | 2026-10-28 | Only 100s | 0 | [October 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/october-2026-only-100s-with-the-aston-shuffle) |
@@ -71,10 +74,32 @@ _No tracks indexed yet._
 | 2026-09-17 | XXX Radio | 0 | [XXX Radio #206](https://soundcloud.com/realmaup/xxx-radio-206) |
 | 2026-09-14 | ERA | 12 | [ERA 232 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-232-rebu-ke-studio-mix) |
 | 2026-09-11 | XXX Radio | 0 | [XXX Radio #205](https://soundcloud.com/realmaup/xxx-radio-205) |
-| 2026-09-05 | ERA | 11 | [ERA 231 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-231-rebu-ke-studio-mix) |
-| 2026-09-03 | XXX Radio | 0 | [XXX Radio #204](https://soundcloud.com/realmaup/xxx-radio-204) |
 
 ### Tracklists
+
+<details>
+<summary>2026-11-06 - ERA - ERA 240 - Rebūke Studio Mix (13 tracks)</summary>
+
+1. ATLAC - Little Closer (Original Mix) ([Beatport](https://www.beatport.com/search?q=ATLAC+Little+Closer+%28Original+Mix%29))
+2. Wheats - M.U.D (Original Mix) ([Beatport](https://www.beatport.com/search?q=Wheats+M.U.D+%28Original+Mix%29))
+3. Omy Cid, Ivax - No Sleep (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Omy+Cid%2C+Ivax+No+Sleep+%28Extended+Mix%29))
+4. Igor Zanga - Rich Girl (Original Mix) ([Beatport](https://www.beatport.com/search?q=Igor+Zanga+Rich+Girl+%28Original+Mix%29))
+5. Jake Bleu - Slide (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Jake+Bleu+Slide+%28Extended+Mix%29))
+6. Frazer, Nacho Padilla - Get Up (Original Mix) ([Beatport](https://www.beatport.com/search?q=Frazer%2C+Nacho+Padilla+Get+Up+%28Original+Mix%29))
+7. Baylee Brown - Frisky (Original Mix) ([Beatport](https://www.beatport.com/search?q=Baylee+Brown+Frisky+%28Original+Mix%29))
+8. Eric Reyes - Last Rodeo (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Eric+Reyes+Last+Rodeo+%28Extended+Mix%29))
+9. DJ Mandraks, Formalize - Next Level (Extended) ([Beatport](https://www.beatport.com/search?q=DJ+Mandraks%2C+Formalize+Next+Level+%28Extended%29))
+10. EdiP - Sober (Extended Mix) ([Beatport](https://www.beatport.com/search?q=EdiP+Sober+%28Extended+Mix%29))
+11. Weska, Sarah De Warren, SOLANCE - Overdrive (Original Mix) ([Beatport](https://www.beatport.com/search?q=Weska%2C+Sarah+De+Warren%2C+SOLANCE+Overdrive+%28Original+Mix%29))
+12. 8Kays, Leghet - See You Move (Extended Mix) ([Beatport](https://www.beatport.com/search?q=8Kays%2C+Leghet+See+You+Move+%28Extended+Mix%29))
+13. Kyparis - Higher (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Kyparis+Higher+%28Extended+Mix%29))
+</details>
+
+<details>
+<summary>2026-11-06 - XXX Radio - XXX Radio #213 (0 tracks)</summary>
+
+_No tracks indexed yet._
+</details>
 
 <details>
 <summary>2026-10-30 - ERA - ERA 239 - Rebūke Studio Mix (12 tracks)</summary>
@@ -266,28 +291,6 @@ _No tracks indexed yet._
 
 <details>
 <summary>2026-09-11 - XXX Radio - XXX Radio #205 (0 tracks)</summary>
-
-_No tracks indexed yet._
-</details>
-
-<details>
-<summary>2026-09-05 - ERA - ERA 231 - Rebūke Studio Mix (11 tracks)</summary>
-
-1. Stef Davidse - To The Moo (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Stef+Davidse+To+The+Moo+%28Extended+Mix%29))
-2. NURAN - Turn It Up (Original Mix) ([Beatport](https://www.beatport.com/search?q=NURAN+Turn+It+Up+%28Original+Mix%29))
-3. Matthias Tanzmann, Chris Di Perri - Hit the Brakes (Extended Version) ([Beatport](https://www.beatport.com/search?q=Matthias+Tanzmann%2C+Chris+Di+Perri+Hit+the+Brakes+%28Extended+Version%29))
-4. G-Pol, EdiP - Say What (Extended Mix) ([Beatport](https://www.beatport.com/search?q=G-Pol%2C+EdiP+Say+What+%28Extended+Mix%29))
-5. Marco Consonni - Own Me (Extended) ([Beatport](https://www.beatport.com/search?q=Marco+Consonni+Own+Me+%28Extended%29))
-6. Leonardo Gonnelli, Samuele Scelfo, Raw Chianti - On Your Body (Original Mix) ([Beatport](https://www.beatport.com/search?q=Leonardo+Gonnelli%2C+Samuele+Scelfo%2C+Raw+Chianti+On+Your+Body+%28Original+Mix%29))
-7. Matt Fax - Blow (Original Mix) ([Beatport](https://www.beatport.com/search?q=Matt+Fax+Blow+%28Original+Mix%29))
-8. Vintage Culture, DEPARTAMENTO - Toxic (Extended) ([Beatport](https://www.beatport.com/search?q=Vintage+Culture%2C+DEPARTAMENTO+Toxic+%28Extended%29))
-9. Magitman, Brisker - Restored (Original Mix) ([Beatport](https://www.beatport.com/search?q=Magitman%2C+Brisker+Restored+%28Original+Mix%29))
-10. Pavel Petrov - Never Fake (Gabss Remix) ([Beatport](https://www.beatport.com/search?q=Pavel+Petrov+Never+Fake+%28Gabss+Remix%29))
-11. Domek - Become One (Original Mix) ([Beatport](https://www.beatport.com/search?q=Domek+Become+One+%28Original+Mix%29))
-</details>
-
-<details>
-<summary>2026-09-03 - XXX Radio - XXX Radio #204 (0 tracks)</summary>
 
 _No tracks indexed yet._
 </details>

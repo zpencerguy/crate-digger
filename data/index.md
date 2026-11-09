@@ -4,24 +4,26 @@ Generated from the local SQLite index. The CSV/JSON files next to this document 
 
 ## Summary
 
-- Mixtapes: 691
-- Mixtapes with tracks: 416
-- Tracks: 5408
-- Month range: 2010-07 to 2026-10
+- Mixtapes: 693
+- Mixtapes with tracks: 417
+- Tracks: 5421
+- Month range: 2010-07 to 2026-11
 
 ## Series
 
 | Series | Mixes | With Tracks | Tracks | Range |
 | --- | ---: | ---: | ---: | --- |
-| ERA | 239 | 154 | 1956 | 2022-04 to 2026-10 |
+| ERA | 240 | 155 | 1969 | 2022-04 to 2026-11 |
 | Magic Tape | 134 | 105 | 1266 | 2010-07 to 2026-09 |
 | Only 100s | 106 | 44 | 635 | 2017-01 to 2026-10 |
-| XXX Radio | 212 | 113 | 1551 | 2022-09 to 2026-10 |
+| XXX Radio | 213 | 113 | 1551 | 2022-09 to 2026-11 |
 
 ## Latest Mixes
 
 | Month | Series | Tracks | Mix |
 | --- | --- | ---: | --- |
+| 2026-11 | ERA | 13 | [ERA 240 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-240-rebu-ke-studio-mix) |
+| 2026-11 | XXX Radio | 0 | [XXX Radio #213](https://soundcloud.com/realmaup/xxx-radio-213) |
 | 2026-10 | ERA | 12 | [ERA 239 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-239-rebu-ke-studio-mix) |
 | 2026-10 | XXX Radio | 0 | [XXX Radio #212](https://soundcloud.com/realmaup/xxx-radio-212) |
 | 2026-10 | Only 100s | 0 | [October 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/october-2026-only-100s-with-the-aston-shuffle) |
@@ -40,5 +42,3 @@ Generated from the local SQLite index. The CSV/JSON files next to this document 
 | 2026-09 | XXX Radio | 0 | [XXX Radio #206](https://soundcloud.com/realmaup/xxx-radio-206) |
 | 2026-09 | ERA | 12 | [ERA 232 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-232-rebu-ke-studio-mix) |
 | 2026-09 | XXX Radio | 0 | [XXX Radio #205](https://soundcloud.com/realmaup/xxx-radio-205) |
-| 2026-09 | ERA | 11 | [ERA 231 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-231-rebu-ke-studio-mix) |
-| 2026-09 | XXX Radio | 0 | [XXX Radio #204](https://soundcloud.com/realmaup/xxx-radio-204) |
