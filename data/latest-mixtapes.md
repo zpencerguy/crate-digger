@@ -6,33 +6,32 @@ Generated from tracked Crate Digger exports. `Release date` uses the exact publi
 
 | Release Date | Series | Tracks | Mixtape |
 | --- | --- | ---: | --- |
-| 2026-11-06 | ERA | 13 | [ERA 240 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-240-rebu-ke-studio-mix) |
-| 2026-11-06 | XXX Radio | 0 | [XXX Radio #213](https://soundcloud.com/realmaup/xxx-radio-213) |
+| 2026-11-13 | ERA | 12 | [ERA 241 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-241-rebu-ke-studio-mix) |
+| 2026-11-13 | XXX Radio | 0 | [XXX Radio #214](https://soundcloud.com/realmaup/xxx-radio-214) |
 | 2026-10-28 | Only 100s | 0 | [October 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/october-2026-only-100s-with-the-aston-shuffle) |
 | 2026-09-03 | Magic Tape | 0 | [MAGIC TAPE 134](https://soundcloud.com/themagician/magic-tape-134) |
 
 ### Tracklists
 
 <details>
-<summary>2026-11-06 - ERA - ERA 240 - Rebūke Studio Mix (13 tracks)</summary>
+<summary>2026-11-13 - ERA - ERA 241 - Rebūke Studio Mix (12 tracks)</summary>
 
-1. ATLAC - Little Closer (Original Mix) ([Beatport](https://www.beatport.com/search?q=ATLAC+Little+Closer+%28Original+Mix%29))
-2. Wheats - M.U.D (Original Mix) ([Beatport](https://www.beatport.com/search?q=Wheats+M.U.D+%28Original+Mix%29))
-3. Omy Cid, Ivax - No Sleep (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Omy+Cid%2C+Ivax+No+Sleep+%28Extended+Mix%29))
-4. Igor Zanga - Rich Girl (Original Mix) ([Beatport](https://www.beatport.com/search?q=Igor+Zanga+Rich+Girl+%28Original+Mix%29))
-5. Jake Bleu - Slide (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Jake+Bleu+Slide+%28Extended+Mix%29))
-6. Frazer, Nacho Padilla - Get Up (Original Mix) ([Beatport](https://www.beatport.com/search?q=Frazer%2C+Nacho+Padilla+Get+Up+%28Original+Mix%29))
-7. Baylee Brown - Frisky (Original Mix) ([Beatport](https://www.beatport.com/search?q=Baylee+Brown+Frisky+%28Original+Mix%29))
-8. Eric Reyes - Last Rodeo (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Eric+Reyes+Last+Rodeo+%28Extended+Mix%29))
-9. DJ Mandraks, Formalize - Next Level (Extended) ([Beatport](https://www.beatport.com/search?q=DJ+Mandraks%2C+Formalize+Next+Level+%28Extended%29))
-10. EdiP - Sober (Extended Mix) ([Beatport](https://www.beatport.com/search?q=EdiP+Sober+%28Extended+Mix%29))
-11. Weska, Sarah De Warren, SOLANCE - Overdrive (Original Mix) ([Beatport](https://www.beatport.com/search?q=Weska%2C+Sarah+De+Warren%2C+SOLANCE+Overdrive+%28Original+Mix%29))
-12. 8Kays, Leghet - See You Move (Extended Mix) ([Beatport](https://www.beatport.com/search?q=8Kays%2C+Leghet+See+You+Move+%28Extended+Mix%29))
-13. Kyparis - Higher (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Kyparis+Higher+%28Extended+Mix%29))
+1. Dillon Nathaniel - Feel Alright (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Dillon+Nathaniel+Feel+Alright+%28Extended+Mix%29))
+2. Space Food, Tommy Veanud - Tap Ta (Original Mix) ([Beatport](https://www.beatport.com/search?q=Space+Food%2C+Tommy+Veanud+Tap+Ta+%28Original+Mix%29))
+3. ATLAC - Vibrate (Original Mix) ([Beatport](https://www.beatport.com/search?q=ATLAC+Vibrate+%28Original+Mix%29))
+4. DYI Mob - Out Of Context (Original Mix) ([Beatport](https://www.beatport.com/search?q=DYI+Mob+Out+Of+Context+%28Original+Mix%29))
+5. Mainer (AR) - Concession (Original Mix) ([Beatport](https://www.beatport.com/search?q=Mainer+%28AR%29+Concession+%28Original+Mix%29))
+6. Blank Sense - RUSHIN' (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Blank+Sense+RUSHIN%27+%28Extended+Mix%29))
+7. Wheats, ella turner - EVERYTHING'S GOOD (Original Mix) ([Beatport](https://www.beatport.com/search?q=Wheats%2C+ella+turner+EVERYTHING%27S+GOOD+%28Original+Mix%29))
+8. Baylee Brown - Keep On (Original Mix) ([Beatport](https://www.beatport.com/search?q=Baylee+Brown+Keep+On+%28Original+Mix%29))
+9. Matthias Tanzmann - Elrow (VIP Mix - Extended Version) ([Beatport](https://www.beatport.com/search?q=Matthias+Tanzmann+Elrow+%28VIP+Mix+-+Extended+Version%29))
+10. Sapian - Takes Me (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Sapian+Takes+Me+%28Extended+Mix%29))
+11. MORGANJ, Weska - No Escape (Original Mix) ([Beatport](https://www.beatport.com/search?q=MORGANJ%2C+Weska+No+Escape+%28Original+Mix%29))
+12. Adam Beyer, Layton Giordani & Green Velvet - Space Date (HNTR & KASIA Remix Extended Mix) ([Beatport](https://www.beatport.com/search?q=Adam+Beyer%2C+Layton+Giordani+%26+Green+Velvet+Space+Date+%28HNTR+%26+KASIA+Remix+Extended+Mix%29))
 </details>
 
 <details>
-<summary>2026-11-06 - XXX Radio - XXX Radio #213 (0 tracks)</summary>
+<summary>2026-11-13 - XXX Radio - XXX Radio #214 (0 tracks)</summary>
 
 _No tracks indexed yet._
 </details>
@@ -54,6 +53,8 @@ _No tracks indexed yet._
 
 | Release Date | Series | Tracks | Mixtape |
 | --- | --- | ---: | --- |
+| 2026-11-13 | ERA | 12 | [ERA 241 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-241-rebu-ke-studio-mix) |
+| 2026-11-13 | XXX Radio | 0 | [XXX Radio #214](https://soundcloud.com/realmaup/xxx-radio-214) |
 | 2026-11-06 | ERA | 13 | [ERA 240 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-240-rebu-ke-studio-mix) |
 | 2026-11-06 | XXX Radio | 0 | [XXX Radio #213](https://soundcloud.com/realmaup/xxx-radio-213) |
 | 2026-10-30 | ERA | 12 | [ERA 239 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-239-rebu-ke-studio-mix) |
@@ -72,10 +73,31 @@ _No tracks indexed yet._
 | 2026-09-24 | XXX Radio | 0 | [XXX Radio #207](https://soundcloud.com/realmaup/xxx-radio-207) |
 | 2026-09-19 | ERA | 12 | [ERA 233 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-233-rebu-ke-studio-mix) |
 | 2026-09-17 | XXX Radio | 0 | [XXX Radio #206](https://soundcloud.com/realmaup/xxx-radio-206) |
-| 2026-09-14 | ERA | 12 | [ERA 232 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-232-rebu-ke-studio-mix) |
-| 2026-09-11 | XXX Radio | 0 | [XXX Radio #205](https://soundcloud.com/realmaup/xxx-radio-205) |
 
 ### Tracklists
+
+<details>
+<summary>2026-11-13 - ERA - ERA 241 - Rebūke Studio Mix (12 tracks)</summary>
+
+1. Dillon Nathaniel - Feel Alright (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Dillon+Nathaniel+Feel+Alright+%28Extended+Mix%29))
+2. Space Food, Tommy Veanud - Tap Ta (Original Mix) ([Beatport](https://www.beatport.com/search?q=Space+Food%2C+Tommy+Veanud+Tap+Ta+%28Original+Mix%29))
+3. ATLAC - Vibrate (Original Mix) ([Beatport](https://www.beatport.com/search?q=ATLAC+Vibrate+%28Original+Mix%29))
+4. DYI Mob - Out Of Context (Original Mix) ([Beatport](https://www.beatport.com/search?q=DYI+Mob+Out+Of+Context+%28Original+Mix%29))
+5. Mainer (AR) - Concession (Original Mix) ([Beatport](https://www.beatport.com/search?q=Mainer+%28AR%29+Concession+%28Original+Mix%29))
+6. Blank Sense - RUSHIN' (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Blank+Sense+RUSHIN%27+%28Extended+Mix%29))
+7. Wheats, ella turner - EVERYTHING'S GOOD (Original Mix) ([Beatport](https://www.beatport.com/search?q=Wheats%2C+ella+turner+EVERYTHING%27S+GOOD+%28Original+Mix%29))
+8. Baylee Brown - Keep On (Original Mix) ([Beatport](https://www.beatport.com/search?q=Baylee+Brown+Keep+On+%28Original+Mix%29))
+9. Matthias Tanzmann - Elrow (VIP Mix - Extended Version) ([Beatport](https://www.beatport.com/search?q=Matthias+Tanzmann+Elrow+%28VIP+Mix+-+Extended+Version%29))
+10. Sapian - Takes Me (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Sapian+Takes+Me+%28Extended+Mix%29))
+11. MORGANJ, Weska - No Escape (Original Mix) ([Beatport](https://www.beatport.com/search?q=MORGANJ%2C+Weska+No+Escape+%28Original+Mix%29))
+12. Adam Beyer, Layton Giordani & Green Velvet - Space Date (HNTR & KASIA Remix Extended Mix) ([Beatport](https://www.beatport.com/search?q=Adam+Beyer%2C+Layton+Giordani+%26+Green+Velvet+Space+Date+%28HNTR+%26+KASIA+Remix+Extended+Mix%29))
+</details>
+
+<details>
+<summary>2026-11-13 - XXX Radio - XXX Radio #214 (0 tracks)</summary>
+
+_No tracks indexed yet._
+</details>
 
 <details>
 <summary>2026-11-06 - ERA - ERA 240 - Rebūke Studio Mix (13 tracks)</summary>
@@ -268,29 +290,6 @@ _No tracks indexed yet._
 
 <details>
 <summary>2026-09-17 - XXX Radio - XXX Radio #206 (0 tracks)</summary>
-
-_No tracks indexed yet._
-</details>
-
-<details>
-<summary>2026-09-14 - ERA - ERA 232 - Rebūke Studio Mix (12 tracks)</summary>
-
-1. Domenico Rondinelli & Giovanni Zarzana - Ukurukuku (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Domenico+Rondinelli+%26+Giovanni+Zarzana+Ukurukuku+%28Extended+Mix%29))
-2. Kapuzen, Niubii - Wanna Rock It (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Kapuzen%2C+Niubii+Wanna+Rock+It+%28Extended+Mix%29))
-3. Skygroover, Johnny Fontana - Halbatross (Original Mix) ([Beatport](https://www.beatport.com/search?q=Skygroover%2C+Johnny+Fontana+Halbatross+%28Original+Mix%29))
-4. Sakura - Body (Original Mix) ([Beatport](https://www.beatport.com/search?q=Sakura+Body+%28Original+Mix%29))
-5. DJ Dan, Taurus (US) - C-Line Woman (Extended Mix) ([Beatport](https://www.beatport.com/search?q=DJ+Dan%2C+Taurus+%28US%29+C-Line+Woman+%28Extended+Mix%29))
-6. George Z - Ce Soir (Extended Mix) ([Beatport](https://www.beatport.com/search?q=George+Z+Ce+Soir+%28Extended+Mix%29))
-7. Giovanni Zarzana - Dream (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Giovanni+Zarzana+Dream+%28Extended+Mix%29))
-8. Abel Budding - Tunnel Vision (Original Mix) ([Beatport](https://www.beatport.com/search?q=Abel+Budding+Tunnel+Vision+%28Original+Mix%29))
-9. Landau, Catta - Cross the Line (Original Mix) ([Beatport](https://www.beatport.com/search?q=Landau%2C+Catta+Cross+the+Line+%28Original+Mix%29))
-10. Volkoder, Korolova - Waiting for You (Original Mix) ([Beatport](https://www.beatport.com/search?q=Volkoder%2C+Korolova+Waiting+for+You+%28Original+Mix%29))
-11. Massano, Humans Musik - Underground (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Massano%2C+Humans+Musik+Underground+%28Extended+Mix%29))
-12. Jast - Dancin (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Jast+Dancin+%28Extended+Mix%29))
-</details>
-
-<details>
-<summary>2026-09-11 - XXX Radio - XXX Radio #205 (0 tracks)</summary>
 
 _No tracks indexed yet._
 </details>

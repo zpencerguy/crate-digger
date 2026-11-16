@@ -4,24 +4,26 @@ Generated from the local SQLite index. The CSV/JSON files next to this document 
 
 ## Summary
 
-- Mixtapes: 693
-- Mixtapes with tracks: 417
-- Tracks: 5421
+- Mixtapes: 695
+- Mixtapes with tracks: 418
+- Tracks: 5433
 - Month range: 2010-07 to 2026-11
 
 ## Series
 
 | Series | Mixes | With Tracks | Tracks | Range |
 | --- | ---: | ---: | ---: | --- |
-| ERA | 240 | 155 | 1969 | 2022-04 to 2026-11 |
+| ERA | 241 | 156 | 1981 | 2022-04 to 2026-11 |
 | Magic Tape | 134 | 105 | 1266 | 2010-07 to 2026-09 |
 | Only 100s | 106 | 44 | 635 | 2017-01 to 2026-10 |
-| XXX Radio | 213 | 113 | 1551 | 2022-09 to 2026-11 |
+| XXX Radio | 214 | 113 | 1551 | 2022-09 to 2026-11 |
 
 ## Latest Mixes
 
 | Month | Series | Tracks | Mix |
 | --- | --- | ---: | --- |
+| 2026-11 | ERA | 12 | [ERA 241 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-241-rebu-ke-studio-mix) |
+| 2026-11 | XXX Radio | 0 | [XXX Radio #214](https://soundcloud.com/realmaup/xxx-radio-214) |
 | 2026-11 | ERA | 13 | [ERA 240 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-240-rebu-ke-studio-mix) |
 | 2026-11 | XXX Radio | 0 | [XXX Radio #213](https://soundcloud.com/realmaup/xxx-radio-213) |
 | 2026-10 | ERA | 12 | [ERA 239 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-239-rebu-ke-studio-mix) |
@@ -40,5 +42,3 @@ Generated from the local SQLite index. The CSV/JSON files next to this document 
 | 2026-09 | XXX Radio | 0 | [XXX Radio #207](https://soundcloud.com/realmaup/xxx-radio-207) |
 | 2026-09 | ERA | 12 | [ERA 233 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-233-rebu-ke-studio-mix) |
 | 2026-09 | XXX Radio | 0 | [XXX Radio #206](https://soundcloud.com/realmaup/xxx-radio-206) |
-| 2026-09 | ERA | 12 | [ERA 232 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-232-rebu-ke-studio-mix) |
-| 2026-09 | XXX Radio | 0 | [XXX Radio #205](https://soundcloud.com/realmaup/xxx-radio-205) |
