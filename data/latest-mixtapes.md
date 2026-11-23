@@ -6,32 +6,32 @@ Generated from tracked Crate Digger exports. `Release date` uses the exact publi
 
 | Release Date | Series | Tracks | Mixtape |
 | --- | --- | ---: | --- |
-| 2026-11-13 | ERA | 12 | [ERA 241 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-241-rebu-ke-studio-mix) |
-| 2026-11-13 | XXX Radio | 0 | [XXX Radio #214](https://soundcloud.com/realmaup/xxx-radio-214) |
+| 2026-11-21 | ERA | 12 | [ERA 242 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-242-rebu-ke-studio-mix) |
+| 2026-11-20 | XXX Radio | 0 | [XXX Radio #215](https://soundcloud.com/realmaup/xxx-radio-215) |
 | 2026-10-28 | Only 100s | 0 | [October 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/october-2026-only-100s-with-the-aston-shuffle) |
 | 2026-09-03 | Magic Tape | 0 | [MAGIC TAPE 134](https://soundcloud.com/themagician/magic-tape-134) |
 
 ### Tracklists
 
 <details>
-<summary>2026-11-13 - ERA - ERA 241 - Rebūke Studio Mix (12 tracks)</summary>
+<summary>2026-11-21 - ERA - ERA 242 - Rebūke Studio Mix (12 tracks)</summary>
 
-1. Dillon Nathaniel - Feel Alright (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Dillon+Nathaniel+Feel+Alright+%28Extended+Mix%29))
-2. Space Food, Tommy Veanud - Tap Ta (Original Mix) ([Beatport](https://www.beatport.com/search?q=Space+Food%2C+Tommy+Veanud+Tap+Ta+%28Original+Mix%29))
-3. ATLAC - Vibrate (Original Mix) ([Beatport](https://www.beatport.com/search?q=ATLAC+Vibrate+%28Original+Mix%29))
-4. DYI Mob - Out Of Context (Original Mix) ([Beatport](https://www.beatport.com/search?q=DYI+Mob+Out+Of+Context+%28Original+Mix%29))
-5. Mainer (AR) - Concession (Original Mix) ([Beatport](https://www.beatport.com/search?q=Mainer+%28AR%29+Concession+%28Original+Mix%29))
-6. Blank Sense - RUSHIN' (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Blank+Sense+RUSHIN%27+%28Extended+Mix%29))
-7. Wheats, ella turner - EVERYTHING'S GOOD (Original Mix) ([Beatport](https://www.beatport.com/search?q=Wheats%2C+ella+turner+EVERYTHING%27S+GOOD+%28Original+Mix%29))
-8. Baylee Brown - Keep On (Original Mix) ([Beatport](https://www.beatport.com/search?q=Baylee+Brown+Keep+On+%28Original+Mix%29))
-9. Matthias Tanzmann - Elrow (VIP Mix - Extended Version) ([Beatport](https://www.beatport.com/search?q=Matthias+Tanzmann+Elrow+%28VIP+Mix+-+Extended+Version%29))
-10. Sapian - Takes Me (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Sapian+Takes+Me+%28Extended+Mix%29))
-11. MORGANJ, Weska - No Escape (Original Mix) ([Beatport](https://www.beatport.com/search?q=MORGANJ%2C+Weska+No+Escape+%28Original+Mix%29))
-12. Adam Beyer, Layton Giordani & Green Velvet - Space Date (HNTR & KASIA Remix Extended Mix) ([Beatport](https://www.beatport.com/search?q=Adam+Beyer%2C+Layton+Giordani+%26+Green+Velvet+Space+Date+%28HNTR+%26+KASIA+Remix+Extended+Mix%29))
+1. G-Pol, Molchan, LEO VASK - Like That (Extended Mix) ([Beatport](https://www.beatport.com/search?q=G-Pol%2C+Molchan%2C+LEO+VASK+Like+That+%28Extended+Mix%29))
+2. Onacity - Get Down (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Onacity+Get+Down+%28Extended+Mix%29))
+3. Ruggier - Take This (Original Mix) ([Beatport](https://www.beatport.com/search?q=Ruggier+Take+This+%28Original+Mix%29))
+4. Baylee Brown - So Fly (Original Mix) ([Beatport](https://www.beatport.com/search?q=Baylee+Brown+So+Fly+%28Original+Mix%29))
+5. Carlo Lio - Gunz Out (Original Mix) ([Beatport](https://www.beatport.com/search?q=Carlo+Lio+Gunz+Out+%28Original+Mix%29))
+6. Arude - Major Way (Original Mix) ([Beatport](https://www.beatport.com/search?q=Arude+Major+Way+%28Original+Mix%29))
+7. Gorgon City, Aya Anne, GENESI (ITA) - The Answer (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Gorgon+City%2C+Aya+Anne%2C+GENESI+%28ITA%29+The+Answer+%28Extended+Mix%29))
+8. Taner (TR) - Puppet Show (Extended) ([Beatport](https://www.beatport.com/search?q=Taner+%28TR%29+Puppet+Show+%28Extended%29))
+9. Hidden Empire - Do You Know Me (Original Mix) ([Beatport](https://www.beatport.com/search?q=Hidden+Empire+Do+You+Know+Me+%28Original+Mix%29))
+10. DONT BLINK - FUCK THAT (Extended Mix) ([Beatport](https://www.beatport.com/search?q=DONT+BLINK+FUCK+THAT+%28Extended+Mix%29))
+11. Volkoder - Miss This (Original Mix) ([Beatport](https://www.beatport.com/search?q=Volkoder+Miss+This+%28Original+Mix%29))
+12. Sacha Robotti & La Boix - Ladies Room (VNSSA Extended Remix) ([Beatport](https://www.beatport.com/search?q=Sacha+Robotti+%26+La+Boix+Ladies+Room+%28VNSSA+Extended+Remix%29))
 </details>
 
 <details>
-<summary>2026-11-13 - XXX Radio - XXX Radio #214 (0 tracks)</summary>
+<summary>2026-11-20 - XXX Radio - XXX Radio #215 (0 tracks)</summary>
 
 _No tracks indexed yet._
 </details>
@@ -53,6 +53,8 @@ _No tracks indexed yet._
 
 | Release Date | Series | Tracks | Mixtape |
 | --- | --- | ---: | --- |
+| 2026-11-21 | ERA | 12 | [ERA 242 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-242-rebu-ke-studio-mix) |
+| 2026-11-20 | XXX Radio | 0 | [XXX Radio #215](https://soundcloud.com/realmaup/xxx-radio-215) |
 | 2026-11-13 | ERA | 12 | [ERA 241 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-241-rebu-ke-studio-mix) |
 | 2026-11-13 | XXX Radio | 0 | [XXX Radio #214](https://soundcloud.com/realmaup/xxx-radio-214) |
 | 2026-11-06 | ERA | 13 | [ERA 240 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-240-rebu-ke-studio-mix) |
@@ -71,10 +73,31 @@ _No tracks indexed yet._
 | 2026-10-02 | XXX Radio | 0 | [XXX Radio #208](https://soundcloud.com/realmaup/xxx-radio-208) |
 | 2026-09-28 | ERA | 16 | [ERA 234 - Giovanni Zarzana Studio Mix](https://soundcloud.com/rebukemusic/era-234-giovanni-zarzana) |
 | 2026-09-24 | XXX Radio | 0 | [XXX Radio #207](https://soundcloud.com/realmaup/xxx-radio-207) |
-| 2026-09-19 | ERA | 12 | [ERA 233 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-233-rebu-ke-studio-mix) |
-| 2026-09-17 | XXX Radio | 0 | [XXX Radio #206](https://soundcloud.com/realmaup/xxx-radio-206) |
 
 ### Tracklists
+
+<details>
+<summary>2026-11-21 - ERA - ERA 242 - Rebūke Studio Mix (12 tracks)</summary>
+
+1. G-Pol, Molchan, LEO VASK - Like That (Extended Mix) ([Beatport](https://www.beatport.com/search?q=G-Pol%2C+Molchan%2C+LEO+VASK+Like+That+%28Extended+Mix%29))
+2. Onacity - Get Down (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Onacity+Get+Down+%28Extended+Mix%29))
+3. Ruggier - Take This (Original Mix) ([Beatport](https://www.beatport.com/search?q=Ruggier+Take+This+%28Original+Mix%29))
+4. Baylee Brown - So Fly (Original Mix) ([Beatport](https://www.beatport.com/search?q=Baylee+Brown+So+Fly+%28Original+Mix%29))
+5. Carlo Lio - Gunz Out (Original Mix) ([Beatport](https://www.beatport.com/search?q=Carlo+Lio+Gunz+Out+%28Original+Mix%29))
+6. Arude - Major Way (Original Mix) ([Beatport](https://www.beatport.com/search?q=Arude+Major+Way+%28Original+Mix%29))
+7. Gorgon City, Aya Anne, GENESI (ITA) - The Answer (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Gorgon+City%2C+Aya+Anne%2C+GENESI+%28ITA%29+The+Answer+%28Extended+Mix%29))
+8. Taner (TR) - Puppet Show (Extended) ([Beatport](https://www.beatport.com/search?q=Taner+%28TR%29+Puppet+Show+%28Extended%29))
+9. Hidden Empire - Do You Know Me (Original Mix) ([Beatport](https://www.beatport.com/search?q=Hidden+Empire+Do+You+Know+Me+%28Original+Mix%29))
+10. DONT BLINK - FUCK THAT (Extended Mix) ([Beatport](https://www.beatport.com/search?q=DONT+BLINK+FUCK+THAT+%28Extended+Mix%29))
+11. Volkoder - Miss This (Original Mix) ([Beatport](https://www.beatport.com/search?q=Volkoder+Miss+This+%28Original+Mix%29))
+12. Sacha Robotti & La Boix - Ladies Room (VNSSA Extended Remix) ([Beatport](https://www.beatport.com/search?q=Sacha+Robotti+%26+La+Boix+Ladies+Room+%28VNSSA+Extended+Remix%29))
+</details>
+
+<details>
+<summary>2026-11-20 - XXX Radio - XXX Radio #215 (0 tracks)</summary>
+
+_No tracks indexed yet._
+</details>
 
 <details>
 <summary>2026-11-13 - ERA - ERA 241 - Rebūke Studio Mix (12 tracks)</summary>
@@ -267,29 +290,6 @@ _No tracks indexed yet._
 
 <details>
 <summary>2026-09-24 - XXX Radio - XXX Radio #207 (0 tracks)</summary>
-
-_No tracks indexed yet._
-</details>
-
-<details>
-<summary>2026-09-19 - ERA - ERA 233 - Rebūke Studio Mix (12 tracks)</summary>
-
-1. Rebūke ft. Hannah Boleyn - Tears From Heaven (Original Mix) ([Beatport](https://www.beatport.com/search?q=Rebu%CC%84ke+ft.+Hannah+Boleyn+Tears+From+Heaven+%28Original+Mix%29))
-2. Dani Sinergia - Flowy (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Dani+Sinergia+Flowy+%28Extended+Mix%29))
-3. Abel Budding - That Kick (Original Mix) ([Beatport](https://www.beatport.com/search?q=Abel+Budding+That+Kick+%28Original+Mix%29))
-4. Tiga, Chris Lake, AYYBO, Aatig - Party Time (feat. Aatig AYYBO Extended Remix) ([Beatport](https://www.beatport.com/search?q=Tiga%2C+Chris+Lake%2C+AYYBO%2C+Aatig+Party+Time+%28feat.+Aatig+AYYBO+Extended+Remix%29))
-5. Jawora - The Party (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Jawora+The+Party+%28Extended+Mix%29))
-6. Harty - There's A Party Goin' On (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Harty+There%27s+A+Party+Goin%27+On+%28Extended+Mix%29))
-7. MAGNVM!, ProOne79 - Jesus (Original Mix) ([Beatport](https://www.beatport.com/search?q=MAGNVM%21%2C+ProOne79+Jesus+%28Original+Mix%29))
-8. Leo Vask - How About You (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Leo+Vask+How+About+You+%28Extended+Mix%29))
-9. Kiko, Olivier Giacomotto - Shake (Original Mix) ([Beatport](https://www.beatport.com/search?q=Kiko%2C+Olivier+Giacomotto+Shake+%28Original+Mix%29))
-10. PETER PAHN - Nocture (Original Mix) ([Beatport](https://www.beatport.com/search?q=PETER+PAHN+Nocture+%28Original+Mix%29))
-11. Adam Beyer, Argy, Alok - Keep Up (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Adam+Beyer%2C+Argy%2C+Alok+Keep+Up+%28Extended+Mix%29))
-12. Volkoder, Anyma (ofc) - Other Dimension (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Volkoder%2C+Anyma+%28ofc%29+Other+Dimension+%28Extended+Mix%29))
-</details>
-
-<details>
-<summary>2026-09-17 - XXX Radio - XXX Radio #206 (0 tracks)</summary>
 
 _No tracks indexed yet._
 </details>
