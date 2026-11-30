@@ -3146,6 +3146,19 @@
     "track_count": 12
   },
   {
+    "id": 700,
+    "month": "2026-11",
+    "release_date": "2026-11-29",
+    "series": "ERA",
+    "title": "ERA 243 - Rebūke Studio Mix",
+    "uploader": "Rebūke",
+    "soundcloud_url": "https://soundcloud.com/rebukemusic/era-243-rebu-ke-studio-mix",
+    "tracklist_url": null,
+    "artwork_url": "https://i1.sndcdn.com/artworks-0zTlZmzeaYzM9wB1-Xloe2w-t500x500.jpg",
+    "soundcloud_embed_html": "<iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2446730511&show_artwork=true\"></iframe>",
+    "track_count": 13
+  },
+  {
     "id": 230,
     "month": "2010-07",
     "release_date": "2010-07-12",
@@ -9058,6 +9071,19 @@
     "tracklist_url": null,
     "artwork_url": "https://i1.sndcdn.com/artworks-wUFZ3Aivd9pyAvwT-eS4Z2Q-t500x500.jpg",
     "soundcloud_embed_html": "<iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2441633436&show_artwork=true\"></iframe>",
+    "track_count": 0
+  },
+  {
+    "id": 699,
+    "month": "2026-11",
+    "release_date": "2026-11-28",
+    "series": "XXX Radio",
+    "title": "XXX Radio #216",
+    "uploader": "Mau P",
+    "soundcloud_url": "https://soundcloud.com/realmaup/xxx-radio-216",
+    "tracklist_url": null,
+    "artwork_url": "https://i1.sndcdn.com/artworks-f5bsI8SRAsRyyRWT-C9xFag-t500x500.jpg",
+    "soundcloud_embed_html": "<iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2446171947&show_artwork=true\"></iframe>",
     "track_count": 0
   }
 ]

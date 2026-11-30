@@ -6,32 +6,33 @@ Generated from tracked Crate Digger exports. `Release date` uses the exact publi
 
 | Release Date | Series | Tracks | Mixtape |
 | --- | --- | ---: | --- |
-| 2026-11-21 | ERA | 12 | [ERA 242 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-242-rebu-ke-studio-mix) |
-| 2026-11-20 | XXX Radio | 0 | [XXX Radio #215](https://soundcloud.com/realmaup/xxx-radio-215) |
+| 2026-11-29 | ERA | 13 | [ERA 243 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-243-rebu-ke-studio-mix) |
+| 2026-11-28 | XXX Radio | 0 | [XXX Radio #216](https://soundcloud.com/realmaup/xxx-radio-216) |
 | 2026-10-28 | Only 100s | 0 | [October 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/october-2026-only-100s-with-the-aston-shuffle) |
 | 2026-09-03 | Magic Tape | 0 | [MAGIC TAPE 134](https://soundcloud.com/themagician/magic-tape-134) |
 
 ### Tracklists
 
 <details>
-<summary>2026-11-21 - ERA - ERA 242 - Rebūke Studio Mix (12 tracks)</summary>
+<summary>2026-11-29 - ERA - ERA 243 - Rebūke Studio Mix (13 tracks)</summary>
 
-1. G-Pol, Molchan, LEO VASK - Like That (Extended Mix) ([Beatport](https://www.beatport.com/search?q=G-Pol%2C+Molchan%2C+LEO+VASK+Like+That+%28Extended+Mix%29))
-2. Onacity - Get Down (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Onacity+Get+Down+%28Extended+Mix%29))
-3. Ruggier - Take This (Original Mix) ([Beatport](https://www.beatport.com/search?q=Ruggier+Take+This+%28Original+Mix%29))
-4. Baylee Brown - So Fly (Original Mix) ([Beatport](https://www.beatport.com/search?q=Baylee+Brown+So+Fly+%28Original+Mix%29))
-5. Carlo Lio - Gunz Out (Original Mix) ([Beatport](https://www.beatport.com/search?q=Carlo+Lio+Gunz+Out+%28Original+Mix%29))
-6. Arude - Major Way (Original Mix) ([Beatport](https://www.beatport.com/search?q=Arude+Major+Way+%28Original+Mix%29))
-7. Gorgon City, Aya Anne, GENESI (ITA) - The Answer (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Gorgon+City%2C+Aya+Anne%2C+GENESI+%28ITA%29+The+Answer+%28Extended+Mix%29))
-8. Taner (TR) - Puppet Show (Extended) ([Beatport](https://www.beatport.com/search?q=Taner+%28TR%29+Puppet+Show+%28Extended%29))
-9. Hidden Empire - Do You Know Me (Original Mix) ([Beatport](https://www.beatport.com/search?q=Hidden+Empire+Do+You+Know+Me+%28Original+Mix%29))
-10. DONT BLINK - FUCK THAT (Extended Mix) ([Beatport](https://www.beatport.com/search?q=DONT+BLINK+FUCK+THAT+%28Extended+Mix%29))
-11. Volkoder - Miss This (Original Mix) ([Beatport](https://www.beatport.com/search?q=Volkoder+Miss+This+%28Original+Mix%29))
-12. Sacha Robotti & La Boix - Ladies Room (VNSSA Extended Remix) ([Beatport](https://www.beatport.com/search?q=Sacha+Robotti+%26+La+Boix+Ladies+Room+%28VNSSA+Extended+Remix%29))
+1. Alves Ds - Underground (Original Mix) ([Beatport](https://www.beatport.com/search?q=Alves+Ds+Underground+%28Original+Mix%29))
+2. Wilder (ITA), The BeatBoy's - Moonlight (Original Mix) ([Beatport](https://www.beatport.com/search?q=Wilder+%28ITA%29%2C+The+BeatBoy%27s+Moonlight+%28Original+Mix%29))
+3. Discip - Flash (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Discip+Flash+%28Extended+Mix%29))
+4. Volkoder - Great (Original Mix) ([Beatport](https://www.beatport.com/search?q=Volkoder+Great+%28Original+Mix%29))
+5. Jebby Jay - Don't Talk (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Jebby+Jay+Don%27t+Talk+%28Extended+Mix%29))
+6. Velasco - Everybody's Lookin' Me (Original Mix) ([Beatport](https://www.beatport.com/search?q=Velasco+Everybody%27s+Lookin%27+Me+%28Original+Mix%29))
+7. Brulefer (EC) - Bring it (Original Mix) ([Beatport](https://www.beatport.com/search?q=Brulefer+%28EC%29+Bring+it+%28Original+Mix%29))
+8. Bulaklak - La Magia (Original Mix) ([Beatport](https://www.beatport.com/search?q=Bulaklak+La+Magia+%28Original+Mix%29))
+9. Mary Reyf - Feel the Bass (Original Mix) ([Beatport](https://www.beatport.com/search?q=Mary+Reyf+Feel+the+Bass+%28Original+Mix%29))
+10. Jack Chapman - Wonderland ([Beatport](https://www.beatport.com/search?q=Jack+Chapman+Wonderland))
+11. CHRISSANDRO - By My Side (Extended) ([Beatport](https://www.beatport.com/search?q=CHRISSANDRO+By+My+Side+%28Extended%29))
+12. Don Diablo, Wax Motif, Natural Born Chillers - Rock The Funky Beat (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Don+Diablo%2C+Wax+Motif%2C+Natural+Born+Chillers+Rock+The+Funky+Beat+%28Extended+Mix%29))
+13. Fideles feat ALLE - Designer (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Fideles+feat+ALLE+Designer+%28Extended+Mix%29))
 </details>
 
 <details>
-<summary>2026-11-20 - XXX Radio - XXX Radio #215 (0 tracks)</summary>
+<summary>2026-11-28 - XXX Radio - XXX Radio #216 (0 tracks)</summary>
 
 _No tracks indexed yet._
 </details>
@@ -53,6 +54,8 @@ _No tracks indexed yet._
 
 | Release Date | Series | Tracks | Mixtape |
 | --- | --- | ---: | --- |
+| 2026-11-29 | ERA | 13 | [ERA 243 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-243-rebu-ke-studio-mix) |
+| 2026-11-28 | XXX Radio | 0 | [XXX Radio #216](https://soundcloud.com/realmaup/xxx-radio-216) |
 | 2026-11-21 | ERA | 12 | [ERA 242 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-242-rebu-ke-studio-mix) |
 | 2026-11-20 | XXX Radio | 0 | [XXX Radio #215](https://soundcloud.com/realmaup/xxx-radio-215) |
 | 2026-11-13 | ERA | 12 | [ERA 241 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-241-rebu-ke-studio-mix) |
@@ -71,10 +74,32 @@ _No tracks indexed yet._
 | 2026-10-05 | ERA | 12 | [ERA 235 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-235-rebu-ke-studio-mix) |
 | 2026-10-03 | Only 100s | 0 | [September 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/september-2026-only-100s-with-the-aston-shuffle) |
 | 2026-10-02 | XXX Radio | 0 | [XXX Radio #208](https://soundcloud.com/realmaup/xxx-radio-208) |
-| 2026-09-28 | ERA | 16 | [ERA 234 - Giovanni Zarzana Studio Mix](https://soundcloud.com/rebukemusic/era-234-giovanni-zarzana) |
-| 2026-09-24 | XXX Radio | 0 | [XXX Radio #207](https://soundcloud.com/realmaup/xxx-radio-207) |
 
 ### Tracklists
+
+<details>
+<summary>2026-11-29 - ERA - ERA 243 - Rebūke Studio Mix (13 tracks)</summary>
+
+1. Alves Ds - Underground (Original Mix) ([Beatport](https://www.beatport.com/search?q=Alves+Ds+Underground+%28Original+Mix%29))
+2. Wilder (ITA), The BeatBoy's - Moonlight (Original Mix) ([Beatport](https://www.beatport.com/search?q=Wilder+%28ITA%29%2C+The+BeatBoy%27s+Moonlight+%28Original+Mix%29))
+3. Discip - Flash (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Discip+Flash+%28Extended+Mix%29))
+4. Volkoder - Great (Original Mix) ([Beatport](https://www.beatport.com/search?q=Volkoder+Great+%28Original+Mix%29))
+5. Jebby Jay - Don't Talk (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Jebby+Jay+Don%27t+Talk+%28Extended+Mix%29))
+6. Velasco - Everybody's Lookin' Me (Original Mix) ([Beatport](https://www.beatport.com/search?q=Velasco+Everybody%27s+Lookin%27+Me+%28Original+Mix%29))
+7. Brulefer (EC) - Bring it (Original Mix) ([Beatport](https://www.beatport.com/search?q=Brulefer+%28EC%29+Bring+it+%28Original+Mix%29))
+8. Bulaklak - La Magia (Original Mix) ([Beatport](https://www.beatport.com/search?q=Bulaklak+La+Magia+%28Original+Mix%29))
+9. Mary Reyf - Feel the Bass (Original Mix) ([Beatport](https://www.beatport.com/search?q=Mary+Reyf+Feel+the+Bass+%28Original+Mix%29))
+10. Jack Chapman - Wonderland ([Beatport](https://www.beatport.com/search?q=Jack+Chapman+Wonderland))
+11. CHRISSANDRO - By My Side (Extended) ([Beatport](https://www.beatport.com/search?q=CHRISSANDRO+By+My+Side+%28Extended%29))
+12. Don Diablo, Wax Motif, Natural Born Chillers - Rock The Funky Beat (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Don+Diablo%2C+Wax+Motif%2C+Natural+Born+Chillers+Rock+The+Funky+Beat+%28Extended+Mix%29))
+13. Fideles feat ALLE - Designer (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Fideles+feat+ALLE+Designer+%28Extended+Mix%29))
+</details>
+
+<details>
+<summary>2026-11-28 - XXX Radio - XXX Radio #216 (0 tracks)</summary>
+
+_No tracks indexed yet._
+</details>
 
 <details>
 <summary>2026-11-21 - ERA - ERA 242 - Rebūke Studio Mix (12 tracks)</summary>
@@ -263,33 +288,6 @@ _No tracks indexed yet._
 
 <details>
 <summary>2026-10-02 - XXX Radio - XXX Radio #208 (0 tracks)</summary>
-
-_No tracks indexed yet._
-</details>
-
-<details>
-<summary>2026-09-28 - ERA - ERA 234 - Giovanni Zarzana Studio Mix (16 tracks)</summary>
-
-1. Giovanni Zarzana - ID + Giovanni Zarzana - Excuse me ([Beatport](https://www.beatport.com/search?q=Giovanni+Zarzana+ID+%2B+Giovanni+Zarzana+-+Excuse+me))
-2. Giovanni Zarzana - XTC ([Beatport](https://www.beatport.com/search?q=Giovanni+Zarzana+XTC))
-3. Giovanni Zarzana - Connection [ERA] ([Beatport](https://www.beatport.com/search?q=Giovanni+Zarzana+Connection+%5BERA%5D))
-4. Giovanni Zarzana - Dream [ERA] ([Beatport](https://www.beatport.com/search?q=Giovanni+Zarzana+Dream+%5BERA%5D))
-5. Giovanni Zarzana - ID ([Beatport](https://www.beatport.com/search?q=Giovanni+Zarzana+ID))
-6. Giovanni Zarzana - ID ([Beatport](https://www.beatport.com/search?q=Giovanni+Zarzana+ID))
-7. Giovanni Zarzana - Question ([Beatport](https://www.beatport.com/search?q=Giovanni+Zarzana+Question))
-8. Post Malone - Rockstar (Giovanni Zarzana remix) ([Beatport](https://www.beatport.com/search?q=Post+Malone+Rockstar+%28Giovanni+Zarzana+remix%29))
-9. Giovanni Zarzana - Fiesta ([Beatport](https://www.beatport.com/search?q=Giovanni+Zarzana+Fiesta))
-10. Giovanni Zarzana - Trinacria ([Beatport](https://www.beatport.com/search?q=Giovanni+Zarzana+Trinacria))
-11. Domenico Rondinelli & Giovanni Zarzana - ID ([Beatport](https://www.beatport.com/search?q=Domenico+Rondinelli+%26+Giovanni+Zarzana+ID))
-12. Domenico Rondinelli & Giovanni Zarzana - Ukurukuku [ERA] ([Beatport](https://www.beatport.com/search?q=Domenico+Rondinelli+%26+Giovanni+Zarzana+Ukurukuku+%5BERA%5D))
-13. Giovanni Zarzana - Little Ting ([Beatport](https://www.beatport.com/search?q=Giovanni+Zarzana+Little+Ting))
-14. Giovanni Zarzana - Money on the line ([Beatport](https://www.beatport.com/search?q=Giovanni+Zarzana+Money+on+the+line))
-15. Giovanni Zarzana - ID ([Beatport](https://www.beatport.com/search?q=Giovanni+Zarzana+ID))
-16. Giovanni Zarzana - Beat me! ([Beatport](https://www.beatport.com/search?q=Giovanni+Zarzana+Beat+me%21))
-</details>
-
-<details>
-<summary>2026-09-24 - XXX Radio - XXX Radio #207 (0 tracks)</summary>
 
 _No tracks indexed yet._
 </details>
