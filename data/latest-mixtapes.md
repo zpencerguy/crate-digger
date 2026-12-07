@@ -6,39 +6,38 @@ Generated from tracked Crate Digger exports. `Release date` uses the exact publi
 
 | Release Date | Series | Tracks | Mixtape |
 | --- | --- | ---: | --- |
-| 2026-11-29 | ERA | 13 | [ERA 243 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-243-rebu-ke-studio-mix) |
-| 2026-11-28 | XXX Radio | 0 | [XXX Radio #216](https://soundcloud.com/realmaup/xxx-radio-216) |
-| 2026-10-28 | Only 100s | 0 | [October 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/october-2026-only-100s-with-the-aston-shuffle) |
+| 2026-12-07 | ERA | 12 | [ERA 244 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-244-rebu-ke-studio-mix) |
+| 2026-12-04 | XXX Radio | 0 | [XXX Radio #217](https://soundcloud.com/realmaup/xxx-radio-217) |
+| 2026-12-01 | Only 100s | 0 | [November 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/november-2026-only-100s-with-the-aston-shuffle) |
 | 2026-09-03 | Magic Tape | 0 | [MAGIC TAPE 134](https://soundcloud.com/themagician/magic-tape-134) |
 
 ### Tracklists
 
 <details>
-<summary>2026-11-29 - ERA - ERA 243 - Rebūke Studio Mix (13 tracks)</summary>
+<summary>2026-12-07 - ERA - ERA 244 - Rebūke Studio Mix (12 tracks)</summary>
 
-1. Alves Ds - Underground (Original Mix) ([Beatport](https://www.beatport.com/search?q=Alves+Ds+Underground+%28Original+Mix%29))
-2. Wilder (ITA), The BeatBoy's - Moonlight (Original Mix) ([Beatport](https://www.beatport.com/search?q=Wilder+%28ITA%29%2C+The+BeatBoy%27s+Moonlight+%28Original+Mix%29))
-3. Discip - Flash (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Discip+Flash+%28Extended+Mix%29))
-4. Volkoder - Great (Original Mix) ([Beatport](https://www.beatport.com/search?q=Volkoder+Great+%28Original+Mix%29))
-5. Jebby Jay - Don't Talk (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Jebby+Jay+Don%27t+Talk+%28Extended+Mix%29))
-6. Velasco - Everybody's Lookin' Me (Original Mix) ([Beatport](https://www.beatport.com/search?q=Velasco+Everybody%27s+Lookin%27+Me+%28Original+Mix%29))
-7. Brulefer (EC) - Bring it (Original Mix) ([Beatport](https://www.beatport.com/search?q=Brulefer+%28EC%29+Bring+it+%28Original+Mix%29))
-8. Bulaklak - La Magia (Original Mix) ([Beatport](https://www.beatport.com/search?q=Bulaklak+La+Magia+%28Original+Mix%29))
-9. Mary Reyf - Feel the Bass (Original Mix) ([Beatport](https://www.beatport.com/search?q=Mary+Reyf+Feel+the+Bass+%28Original+Mix%29))
-10. Jack Chapman - Wonderland ([Beatport](https://www.beatport.com/search?q=Jack+Chapman+Wonderland))
-11. CHRISSANDRO - By My Side (Extended) ([Beatport](https://www.beatport.com/search?q=CHRISSANDRO+By+My+Side+%28Extended%29))
-12. Don Diablo, Wax Motif, Natural Born Chillers - Rock The Funky Beat (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Don+Diablo%2C+Wax+Motif%2C+Natural+Born+Chillers+Rock+The+Funky+Beat+%28Extended+Mix%29))
-13. Fideles feat ALLE - Designer (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Fideles+feat+ALLE+Designer+%28Extended+Mix%29))
+1. eb_flow - Freshold (Original Mix) ([Beatport](https://www.beatport.com/search?q=eb_flow+Freshold+%28Original+Mix%29))
+2. Di Red - Da Club (Original Mix) ([Beatport](https://www.beatport.com/search?q=Di+Red+Da+Club+%28Original+Mix%29))
+3. CAMELPHAT - Love Dub Down (Extended Mix) ([Beatport](https://www.beatport.com/search?q=CAMELPHAT+Love+Dub+Down+%28Extended+Mix%29))
+4. Oxlay - Leon's Dreams (Original Mix) ([Beatport](https://www.beatport.com/search?q=Oxlay+Leon%27s+Dreams+%28Original+Mix%29))
+5. Aaran D, KiRKie - Body (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Aaran+D%2C+KiRKie+Body+%28Extended+Mix%29))
+6. Volkoder - 2026 Girls (Original Mix) ([Beatport](https://www.beatport.com/search?q=Volkoder+2026+Girls+%28Original+Mix%29))
+7. TBT - M.M (Original Mix) ([Beatport](https://www.beatport.com/search?q=TBT+M.M+%28Original+Mix%29))
+8. TOYZZ - One Pill (Extended Mix) ([Beatport](https://www.beatport.com/search?q=TOYZZ+One+Pill+%28Extended+Mix%29))
+9. Stefano Crabuzza, Alfrenk - Smilling (Original Mix) ([Beatport](https://www.beatport.com/search?q=Stefano+Crabuzza%2C+Alfrenk+Smilling+%28Original+Mix%29))
+10. ROUND10 - Evermore (Original Mix) ([Beatport](https://www.beatport.com/search?q=ROUND10+Evermore+%28Original+Mix%29))
+11. Shiino - Dirty Talking (Original Mix) ([Beatport](https://www.beatport.com/search?q=Shiino+Dirty+Talking+%28Original+Mix%29))
+12. Darkzii - CreEpingg (Original Mix) ([Beatport](https://www.beatport.com/search?q=Darkzii+CreEpingg+%28Original+Mix%29))
 </details>
 
 <details>
-<summary>2026-11-28 - XXX Radio - XXX Radio #216 (0 tracks)</summary>
+<summary>2026-12-04 - XXX Radio - XXX Radio #217 (0 tracks)</summary>
 
 _No tracks indexed yet._
 </details>
 
 <details>
-<summary>2026-10-28 - Only 100s - October 2026 - Only 100s with The Aston Shuffle (0 tracks)</summary>
+<summary>2026-12-01 - Only 100s - November 2026 - Only 100s with The Aston Shuffle (0 tracks)</summary>
 
 _No tracks indexed yet._
 </details>
@@ -54,6 +53,9 @@ _No tracks indexed yet._
 
 | Release Date | Series | Tracks | Mixtape |
 | --- | --- | ---: | --- |
+| 2026-12-07 | ERA | 12 | [ERA 244 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-244-rebu-ke-studio-mix) |
+| 2026-12-04 | XXX Radio | 0 | [XXX Radio #217](https://soundcloud.com/realmaup/xxx-radio-217) |
+| 2026-12-01 | Only 100s | 0 | [November 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/november-2026-only-100s-with-the-aston-shuffle) |
 | 2026-11-29 | ERA | 13 | [ERA 243 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-243-rebu-ke-studio-mix) |
 | 2026-11-28 | XXX Radio | 0 | [XXX Radio #216](https://soundcloud.com/realmaup/xxx-radio-216) |
 | 2026-11-21 | ERA | 12 | [ERA 242 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-242-rebu-ke-studio-mix) |
@@ -71,11 +73,37 @@ _No tracks indexed yet._
 | 2026-10-16 | XXX Radio | 0 | [XXX Radio #210](https://soundcloud.com/realmaup/xxx-radio-210) |
 | 2026-10-11 | ERA | 13 | [ERA 236 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-236-rebu-ke-studio-mix) |
 | 2026-10-08 | XXX Radio | 0 | [XXX Radio #209](https://soundcloud.com/realmaup/xxx-radio-209) |
-| 2026-10-05 | ERA | 12 | [ERA 235 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-235-rebu-ke-studio-mix) |
-| 2026-10-03 | Only 100s | 0 | [September 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/september-2026-only-100s-with-the-aston-shuffle) |
-| 2026-10-02 | XXX Radio | 0 | [XXX Radio #208](https://soundcloud.com/realmaup/xxx-radio-208) |
 
 ### Tracklists
+
+<details>
+<summary>2026-12-07 - ERA - ERA 244 - Rebūke Studio Mix (12 tracks)</summary>
+
+1. eb_flow - Freshold (Original Mix) ([Beatport](https://www.beatport.com/search?q=eb_flow+Freshold+%28Original+Mix%29))
+2. Di Red - Da Club (Original Mix) ([Beatport](https://www.beatport.com/search?q=Di+Red+Da+Club+%28Original+Mix%29))
+3. CAMELPHAT - Love Dub Down (Extended Mix) ([Beatport](https://www.beatport.com/search?q=CAMELPHAT+Love+Dub+Down+%28Extended+Mix%29))
+4. Oxlay - Leon's Dreams (Original Mix) ([Beatport](https://www.beatport.com/search?q=Oxlay+Leon%27s+Dreams+%28Original+Mix%29))
+5. Aaran D, KiRKie - Body (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Aaran+D%2C+KiRKie+Body+%28Extended+Mix%29))
+6. Volkoder - 2026 Girls (Original Mix) ([Beatport](https://www.beatport.com/search?q=Volkoder+2026+Girls+%28Original+Mix%29))
+7. TBT - M.M (Original Mix) ([Beatport](https://www.beatport.com/search?q=TBT+M.M+%28Original+Mix%29))
+8. TOYZZ - One Pill (Extended Mix) ([Beatport](https://www.beatport.com/search?q=TOYZZ+One+Pill+%28Extended+Mix%29))
+9. Stefano Crabuzza, Alfrenk - Smilling (Original Mix) ([Beatport](https://www.beatport.com/search?q=Stefano+Crabuzza%2C+Alfrenk+Smilling+%28Original+Mix%29))
+10. ROUND10 - Evermore (Original Mix) ([Beatport](https://www.beatport.com/search?q=ROUND10+Evermore+%28Original+Mix%29))
+11. Shiino - Dirty Talking (Original Mix) ([Beatport](https://www.beatport.com/search?q=Shiino+Dirty+Talking+%28Original+Mix%29))
+12. Darkzii - CreEpingg (Original Mix) ([Beatport](https://www.beatport.com/search?q=Darkzii+CreEpingg+%28Original+Mix%29))
+</details>
+
+<details>
+<summary>2026-12-04 - XXX Radio - XXX Radio #217 (0 tracks)</summary>
+
+_No tracks indexed yet._
+</details>
+
+<details>
+<summary>2026-12-01 - Only 100s - November 2026 - Only 100s with The Aston Shuffle (0 tracks)</summary>
+
+_No tracks indexed yet._
+</details>
 
 <details>
 <summary>2026-11-29 - ERA - ERA 243 - Rebūke Studio Mix (13 tracks)</summary>
@@ -259,35 +287,6 @@ _No tracks indexed yet._
 
 <details>
 <summary>2026-10-08 - XXX Radio - XXX Radio #209 (0 tracks)</summary>
-
-_No tracks indexed yet._
-</details>
-
-<details>
-<summary>2026-10-05 - ERA - ERA 235 - Rebūke Studio Mix (12 tracks)</summary>
-
-1. Antonio, Tony Dark Eyes - Moi (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Antonio%2C+Tony+Dark+Eyes+Moi+%28Extended+Mix%29))
-2. Dats, Berenguer - Walking on Air (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Dats%2C+Berenguer+Walking+on+Air+%28Extended+Mix%29))
-3. Emma Clair - Sanctuary (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Emma+Clair+Sanctuary+%28Extended+Mix%29))
-4. Paskman - APOLLO 11 (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Paskman+APOLLO+11+%28Extended+Mix%29))
-5. J. Worra - Adored (Extended) ([Beatport](https://www.beatport.com/search?q=J.+Worra+Adored+%28Extended%29))
-6. Avilo, N2N - Ms. Jackson (Original Mix) ([Beatport](https://www.beatport.com/search?q=Avilo%2C+N2N+Ms.+Jackson+%28Original+Mix%29))
-7. Plastic Robots, Underlow - Stimulated (Original Mix) ([Beatport](https://www.beatport.com/search?q=Plastic+Robots%2C+Underlow+Stimulated+%28Original+Mix%29))
-8. NILU (DK) - NOACID (Extended) ([Beatport](https://www.beatport.com/search?q=NILU+%28DK%29+NOACID+%28Extended%29))
-9. Rick Silva - Shakers & The Movers (Original Mix) ([Beatport](https://www.beatport.com/search?q=Rick+Silva+Shakers+%26+The+Movers+%28Original+Mix%29))
-10. Kiko, Olivier Giacomotto - More Pressure (Original Mix) ([Beatport](https://www.beatport.com/search?q=Kiko%2C+Olivier+Giacomotto+More+Pressure+%28Original+Mix%29))
-11. SCRIPT, Franksy - Inside The Brain (Original Mix) ([Beatport](https://www.beatport.com/search?q=SCRIPT%2C+Franksy+Inside+The+Brain+%28Original+Mix%29))
-12. Victor Ruiz, Alex Stein - Master Of Reality (Original Mix) ([Beatport](https://www.beatport.com/search?q=Victor+Ruiz%2C+Alex+Stein+Master+Of+Reality+%28Original+Mix%29))
-</details>
-
-<details>
-<summary>2026-10-03 - Only 100s - September 2026 - Only 100s with The Aston Shuffle (0 tracks)</summary>
-
-_No tracks indexed yet._
-</details>
-
-<details>
-<summary>2026-10-02 - XXX Radio - XXX Radio #208 (0 tracks)</summary>
 
 _No tracks indexed yet._
 </details>

@@ -4,24 +4,27 @@ Generated from the local SQLite index. The CSV/JSON files next to this document 
 
 ## Summary
 
-- Mixtapes: 699
-- Mixtapes with tracks: 420
-- Tracks: 5458
-- Month range: 2010-07 to 2026-11
+- Mixtapes: 702
+- Mixtapes with tracks: 421
+- Tracks: 5470
+- Month range: 2010-07 to 2026-12
 
 ## Series
 
 | Series | Mixes | With Tracks | Tracks | Range |
 | --- | ---: | ---: | ---: | --- |
-| ERA | 243 | 158 | 2006 | 2022-04 to 2026-11 |
+| ERA | 244 | 159 | 2018 | 2022-04 to 2026-12 |
 | Magic Tape | 134 | 105 | 1266 | 2010-07 to 2026-09 |
-| Only 100s | 106 | 44 | 635 | 2017-01 to 2026-10 |
-| XXX Radio | 216 | 113 | 1551 | 2022-09 to 2026-11 |
+| Only 100s | 107 | 44 | 635 | 2017-01 to 2026-11 |
+| XXX Radio | 217 | 113 | 1551 | 2022-09 to 2026-12 |
 
 ## Latest Mixes
 
 | Month | Series | Tracks | Mix |
 | --- | --- | ---: | --- |
+| 2026-12 | ERA | 12 | [ERA 244 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-244-rebu-ke-studio-mix) |
+| 2026-12 | XXX Radio | 0 | [XXX Radio #217](https://soundcloud.com/realmaup/xxx-radio-217) |
+| 2026-11 | Only 100s | 0 | [November 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/november-2026-only-100s-with-the-aston-shuffle) |
 | 2026-11 | ERA | 13 | [ERA 243 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-243-rebu-ke-studio-mix) |
 | 2026-11 | XXX Radio | 0 | [XXX Radio #216](https://soundcloud.com/realmaup/xxx-radio-216) |
 | 2026-11 | ERA | 12 | [ERA 242 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-242-rebu-ke-studio-mix) |
@@ -39,6 +42,3 @@ Generated from the local SQLite index. The CSV/JSON files next to this document 
 | 2026-10 | XXX Radio | 0 | [XXX Radio #210](https://soundcloud.com/realmaup/xxx-radio-210) |
 | 2026-10 | ERA | 13 | [ERA 236 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-236-rebu-ke-studio-mix) |
 | 2026-10 | XXX Radio | 0 | [XXX Radio #209](https://soundcloud.com/realmaup/xxx-radio-209) |
-| 2026-10 | ERA | 12 | [ERA 235 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-235-rebu-ke-studio-mix) |
-| 2026-10 | XXX Radio | 0 | [XXX Radio #208](https://soundcloud.com/realmaup/xxx-radio-208) |
-| 2026-09 | Only 100s | 0 | [September 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/september-2026-only-100s-with-the-aston-shuffle) |
