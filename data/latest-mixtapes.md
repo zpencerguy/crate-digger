@@ -6,32 +6,32 @@ Generated from tracked Crate Digger exports. `Release date` uses the exact publi
 
 | Release Date | Series | Tracks | Mixtape |
 | --- | --- | ---: | --- |
-| 2026-12-07 | ERA | 12 | [ERA 244 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-244-rebu-ke-studio-mix) |
-| 2026-12-04 | XXX Radio | 0 | [XXX Radio #217](https://soundcloud.com/realmaup/xxx-radio-217) |
+| 2026-12-14 | ERA | 12 | [ERA 245 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-245-rebu-ke-studio-mix) |
+| 2026-12-11 | XXX Radio | 0 | [XXX Radio #218](https://soundcloud.com/realmaup/xxx-radio-218) |
 | 2026-12-01 | Only 100s | 0 | [November 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/november-2026-only-100s-with-the-aston-shuffle) |
 | 2026-09-03 | Magic Tape | 0 | [MAGIC TAPE 134](https://soundcloud.com/themagician/magic-tape-134) |
 
 ### Tracklists
 
 <details>
-<summary>2026-12-07 - ERA - ERA 244 - Rebūke Studio Mix (12 tracks)</summary>
+<summary>2026-12-14 - ERA - ERA 245 - Rebūke Studio Mix (12 tracks)</summary>
 
-1. eb_flow - Freshold (Original Mix) ([Beatport](https://www.beatport.com/search?q=eb_flow+Freshold+%28Original+Mix%29))
-2. Di Red - Da Club (Original Mix) ([Beatport](https://www.beatport.com/search?q=Di+Red+Da+Club+%28Original+Mix%29))
-3. CAMELPHAT - Love Dub Down (Extended Mix) ([Beatport](https://www.beatport.com/search?q=CAMELPHAT+Love+Dub+Down+%28Extended+Mix%29))
-4. Oxlay - Leon's Dreams (Original Mix) ([Beatport](https://www.beatport.com/search?q=Oxlay+Leon%27s+Dreams+%28Original+Mix%29))
-5. Aaran D, KiRKie - Body (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Aaran+D%2C+KiRKie+Body+%28Extended+Mix%29))
-6. Volkoder - 2026 Girls (Original Mix) ([Beatport](https://www.beatport.com/search?q=Volkoder+2026+Girls+%28Original+Mix%29))
-7. TBT - M.M (Original Mix) ([Beatport](https://www.beatport.com/search?q=TBT+M.M+%28Original+Mix%29))
-8. TOYZZ - One Pill (Extended Mix) ([Beatport](https://www.beatport.com/search?q=TOYZZ+One+Pill+%28Extended+Mix%29))
-9. Stefano Crabuzza, Alfrenk - Smilling (Original Mix) ([Beatport](https://www.beatport.com/search?q=Stefano+Crabuzza%2C+Alfrenk+Smilling+%28Original+Mix%29))
-10. ROUND10 - Evermore (Original Mix) ([Beatport](https://www.beatport.com/search?q=ROUND10+Evermore+%28Original+Mix%29))
-11. Shiino - Dirty Talking (Original Mix) ([Beatport](https://www.beatport.com/search?q=Shiino+Dirty+Talking+%28Original+Mix%29))
-12. Darkzii - CreEpingg (Original Mix) ([Beatport](https://www.beatport.com/search?q=Darkzii+CreEpingg+%28Original+Mix%29))
+1. Discip - Hard Feelings (Extended Mix) [Hellbent Records] ([Beatport](https://www.beatport.com/search?q=Discip+Hard+Feelings+%28Extended+Mix%29+%5BHellbent+Records%5D))
+2. Beave - Zoolander (Extended Mix) [Solid Grooves Records] ([Beatport](https://www.beatport.com/search?q=Beave+Zoolander+%28Extended+Mix%29+%5BSolid+Grooves+Records%5D))
+3. Poteet - Record Spins (Original Mix) [Groove Time] ([Beatport](https://www.beatport.com/search?q=Poteet+Record+Spins+%28Original+Mix%29+%5BGroove+Time%5D))
+4. Shiino - Drink (Original Mix) [Mooncircles Records] ([Beatport](https://www.beatport.com/search?q=Shiino+Drink+%28Original+Mix%29+%5BMooncircles+Records%5D))
+5. Joseph Capriati, Max Styler, Kuuda - Love Forever (feat. Kuuda Joseph Capriati Extended Remix) [Nu Moda] ([Beatport](https://www.beatport.com/search?q=Joseph+Capriati%2C+Max+Styler%2C+Kuuda+Love+Forever+%28feat.+Kuuda+Joseph+Capriati+Extended+Remix%29+%5BNu+Moda%5D))
+6. Nopopstar - Everything I Need (Extended Mix) [Exx Underground] ([Beatport](https://www.beatport.com/search?q=Nopopstar+Everything+I+Need+%28Extended+Mix%29+%5BExx+Underground%5D))
+7. Adam Ten, Kino Todo, Tair Haim - Justice (Extended Mix) [Hellbent Records] ([Beatport](https://www.beatport.com/search?q=Adam+Ten%2C+Kino+Todo%2C+Tair+Haim+Justice+%28Extended+Mix%29+%5BHellbent+Records%5D))
+8. Jeff Sorkowitz - Perverse (Original Mix) [Short Circuit] ([Beatport](https://www.beatport.com/search?q=Jeff+Sorkowitz+Perverse+%28Original+Mix%29+%5BShort+Circuit%5D))
+9. Ivan PolliX - Foot On The Gas (Extended Mix) [Sundle Records] ([Beatport](https://www.beatport.com/search?q=Ivan+PolliX+Foot+On+The+Gas+%28Extended+Mix%29+%5BSundle+Records%5D))
+10. Pitros - Big Mouth (Extended Mix) [Criterio Music] ([Beatport](https://www.beatport.com/search?q=Pitros+Big+Mouth+%28Extended+Mix%29+%5BCriterio+Music%5D))
+11. Joshwa - Out of My Mind (Extended Mix) [Hellbent Records] ([Beatport](https://www.beatport.com/search?q=Joshwa+Out+of+My+Mind+%28Extended+Mix%29+%5BHellbent+Records%5D))
+12. SOLIM - You & Me (Extended Mix) [Exx Talents] ([Beatport](https://www.beatport.com/search?q=SOLIM+You+%26+Me+%28Extended+Mix%29+%5BExx+Talents%5D))
 </details>
 
 <details>
-<summary>2026-12-04 - XXX Radio - XXX Radio #217 (0 tracks)</summary>
+<summary>2026-12-11 - XXX Radio - XXX Radio #218 (0 tracks)</summary>
 
 _No tracks indexed yet._
 </details>
@@ -53,6 +53,8 @@ _No tracks indexed yet._
 
 | Release Date | Series | Tracks | Mixtape |
 | --- | --- | ---: | --- |
+| 2026-12-14 | ERA | 12 | [ERA 245 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-245-rebu-ke-studio-mix) |
+| 2026-12-11 | XXX Radio | 0 | [XXX Radio #218](https://soundcloud.com/realmaup/xxx-radio-218) |
 | 2026-12-07 | ERA | 12 | [ERA 244 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-244-rebu-ke-studio-mix) |
 | 2026-12-04 | XXX Radio | 0 | [XXX Radio #217](https://soundcloud.com/realmaup/xxx-radio-217) |
 | 2026-12-01 | Only 100s | 0 | [November 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/november-2026-only-100s-with-the-aston-shuffle) |
@@ -71,10 +73,31 @@ _No tracks indexed yet._
 | 2026-10-23 | XXX Radio | 0 | [XXX Radio #211](https://soundcloud.com/realmaup/xxx-radio-211) |
 | 2026-10-19 | ERA | 0 | [ERA 237 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-237-rebu-ke-studio-mix) |
 | 2026-10-16 | XXX Radio | 0 | [XXX Radio #210](https://soundcloud.com/realmaup/xxx-radio-210) |
-| 2026-10-11 | ERA | 13 | [ERA 236 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-236-rebu-ke-studio-mix) |
-| 2026-10-08 | XXX Radio | 0 | [XXX Radio #209](https://soundcloud.com/realmaup/xxx-radio-209) |
 
 ### Tracklists
+
+<details>
+<summary>2026-12-14 - ERA - ERA 245 - Rebūke Studio Mix (12 tracks)</summary>
+
+1. Discip - Hard Feelings (Extended Mix) [Hellbent Records] ([Beatport](https://www.beatport.com/search?q=Discip+Hard+Feelings+%28Extended+Mix%29+%5BHellbent+Records%5D))
+2. Beave - Zoolander (Extended Mix) [Solid Grooves Records] ([Beatport](https://www.beatport.com/search?q=Beave+Zoolander+%28Extended+Mix%29+%5BSolid+Grooves+Records%5D))
+3. Poteet - Record Spins (Original Mix) [Groove Time] ([Beatport](https://www.beatport.com/search?q=Poteet+Record+Spins+%28Original+Mix%29+%5BGroove+Time%5D))
+4. Shiino - Drink (Original Mix) [Mooncircles Records] ([Beatport](https://www.beatport.com/search?q=Shiino+Drink+%28Original+Mix%29+%5BMooncircles+Records%5D))
+5. Joseph Capriati, Max Styler, Kuuda - Love Forever (feat. Kuuda Joseph Capriati Extended Remix) [Nu Moda] ([Beatport](https://www.beatport.com/search?q=Joseph+Capriati%2C+Max+Styler%2C+Kuuda+Love+Forever+%28feat.+Kuuda+Joseph+Capriati+Extended+Remix%29+%5BNu+Moda%5D))
+6. Nopopstar - Everything I Need (Extended Mix) [Exx Underground] ([Beatport](https://www.beatport.com/search?q=Nopopstar+Everything+I+Need+%28Extended+Mix%29+%5BExx+Underground%5D))
+7. Adam Ten, Kino Todo, Tair Haim - Justice (Extended Mix) [Hellbent Records] ([Beatport](https://www.beatport.com/search?q=Adam+Ten%2C+Kino+Todo%2C+Tair+Haim+Justice+%28Extended+Mix%29+%5BHellbent+Records%5D))
+8. Jeff Sorkowitz - Perverse (Original Mix) [Short Circuit] ([Beatport](https://www.beatport.com/search?q=Jeff+Sorkowitz+Perverse+%28Original+Mix%29+%5BShort+Circuit%5D))
+9. Ivan PolliX - Foot On The Gas (Extended Mix) [Sundle Records] ([Beatport](https://www.beatport.com/search?q=Ivan+PolliX+Foot+On+The+Gas+%28Extended+Mix%29+%5BSundle+Records%5D))
+10. Pitros - Big Mouth (Extended Mix) [Criterio Music] ([Beatport](https://www.beatport.com/search?q=Pitros+Big+Mouth+%28Extended+Mix%29+%5BCriterio+Music%5D))
+11. Joshwa - Out of My Mind (Extended Mix) [Hellbent Records] ([Beatport](https://www.beatport.com/search?q=Joshwa+Out+of+My+Mind+%28Extended+Mix%29+%5BHellbent+Records%5D))
+12. SOLIM - You & Me (Extended Mix) [Exx Talents] ([Beatport](https://www.beatport.com/search?q=SOLIM+You+%26+Me+%28Extended+Mix%29+%5BExx+Talents%5D))
+</details>
+
+<details>
+<summary>2026-12-11 - XXX Radio - XXX Radio #218 (0 tracks)</summary>
+
+_No tracks indexed yet._
+</details>
 
 <details>
 <summary>2026-12-07 - ERA - ERA 244 - Rebūke Studio Mix (12 tracks)</summary>
@@ -263,30 +286,6 @@ _No tracks indexed yet._
 
 <details>
 <summary>2026-10-16 - XXX Radio - XXX Radio #210 (0 tracks)</summary>
-
-_No tracks indexed yet._
-</details>
-
-<details>
-<summary>2026-10-11 - ERA - ERA 236 - Rebūke Studio Mix (13 tracks)</summary>
-
-1. King Julian - Feeling Alright (Original Mix) ([Beatport](https://www.beatport.com/search?q=King+Julian+Feeling+Alright+%28Original+Mix%29))
-2. Jardana - Morning (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Jardana+Morning+%28Extended+Mix%29))
-3. Greggio - Lets Go Down (Extended) ([Beatport](https://www.beatport.com/search?q=Greggio+Lets+Go+Down+%28Extended%29))
-4. Green Velvet, Detlef - Work With Me (Original Mix) ([Beatport](https://www.beatport.com/search?q=Green+Velvet%2C+Detlef+Work+With+Me+%28Original+Mix%29))
-5. BR3NDEL - Like Play (Extended Mix) ([Beatport](https://www.beatport.com/search?q=BR3NDEL+Like+Play+%28Extended+Mix%29))
-6. Tony Cortez - Mirame (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Tony+Cortez+Mirame+%28Extended+Mix%29))
-7. Solomun, Skepta, Dom Dolla - DANGER DANGER (Extended) ([Beatport](https://www.beatport.com/search?q=Solomun%2C+Skepta%2C+Dom+Dolla+DANGER+DANGER+%28Extended%29))
-8. LOOZBONE - Nine to Five (Extended Mix) ([Beatport](https://www.beatport.com/search?q=LOOZBONE+Nine+to+Five+%28Extended+Mix%29))
-9. Juicy Romance 'Not Your Baby' (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Juicy+Romance+%27Not+Your+Baby%27+%28Extended+Mix%29))
-10. Kriss Reeve - Shake Your Body (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Kriss+Reeve+Shake+Your+Body+%28Extended+Mix%29))
-11. Sharam Jey, Pietro (BR) - Nasty Dance (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Sharam+Jey%2C+Pietro+%28BR%29+Nasty+Dance+%28Extended+Mix%29))
-12. Rafael Cerato - Never Crash (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Rafael+Cerato+Never+Crash+%28Extended+Mix%29))
-13. SONNIY & D.K.O - No Sleep (Extended Mix) ([Beatport](https://www.beatport.com/search?q=SONNIY+%26+D.K.O+No+Sleep+%28Extended+Mix%29))
-</details>
-
-<details>
-<summary>2026-10-08 - XXX Radio - XXX Radio #209 (0 tracks)</summary>
 
 _No tracks indexed yet._
 </details>
