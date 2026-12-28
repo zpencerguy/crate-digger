@@ -4,24 +4,26 @@ Generated from the local SQLite index. The CSV/JSON files next to this document 
 
 ## Summary
 
-- Mixtapes: 706
-- Mixtapes with tracks: 423
-- Tracks: 5494
+- Mixtapes: 708
+- Mixtapes with tracks: 424
+- Tracks: 5506
 - Month range: 2010-07 to 2026-12
 
 ## Series
 
 | Series | Mixes | With Tracks | Tracks | Range |
 | --- | ---: | ---: | ---: | --- |
-| ERA | 246 | 161 | 2042 | 2022-04 to 2026-12 |
+| ERA | 247 | 162 | 2054 | 2022-04 to 2026-12 |
 | Magic Tape | 134 | 105 | 1266 | 2010-07 to 2026-09 |
 | Only 100s | 107 | 44 | 635 | 2017-01 to 2026-11 |
-| XXX Radio | 219 | 113 | 1551 | 2022-09 to 2026-12 |
+| XXX Radio | 220 | 113 | 1551 | 2022-09 to 2026-12 |
 
 ## Latest Mixes
 
 | Month | Series | Tracks | Mix |
 | --- | --- | ---: | --- |
+| 2026-12 | ERA | 12 | [ERA 247 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-247-rebu-ke-studio-mix) |
+| 2026-12 | XXX Radio | 0 | [XXX Radio #220](https://soundcloud.com/realmaup/xxx-radio-220) |
 | 2026-12 | ERA | 12 | [ERA 246 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-246-rebu-ke-studio-mix) |
 | 2026-12 | XXX Radio | 0 | [XXX Radio #219](https://soundcloud.com/realmaup/xxx-radio-219) |
 | 2026-12 | ERA | 12 | [ERA 245 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-245-rebu-ke-studio-mix) |
@@ -40,5 +42,3 @@ Generated from the local SQLite index. The CSV/JSON files next to this document 
 | 2026-10 | ERA | 12 | [ERA 239 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-239-rebu-ke-studio-mix) |
 | 2026-10 | XXX Radio | 0 | [XXX Radio #212](https://soundcloud.com/realmaup/xxx-radio-212) |
 | 2026-10 | Only 100s | 0 | [October 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/october-2026-only-100s-with-the-aston-shuffle) |
-| 2026-10 | ERA | 16 | [ERA 238 - Ethan Ramos Studio Mix](https://soundcloud.com/rebukemusic/era-238-ethan-ramos-studio-mix) |
-| 2026-10 | XXX Radio | 0 | [XXX Radio #211](https://soundcloud.com/realmaup/xxx-radio-211) |

@@ -6,32 +6,32 @@ Generated from tracked Crate Digger exports. `Release date` uses the exact publi
 
 | Release Date | Series | Tracks | Mixtape |
 | --- | --- | ---: | --- |
-| 2026-12-19 | ERA | 12 | [ERA 246 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-246-rebu-ke-studio-mix) |
-| 2026-12-18 | XXX Radio | 0 | [XXX Radio #219](https://soundcloud.com/realmaup/xxx-radio-219) |
+| 2026-12-28 | ERA | 12 | [ERA 247 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-247-rebu-ke-studio-mix) |
+| 2026-12-24 | XXX Radio | 0 | [XXX Radio #220](https://soundcloud.com/realmaup/xxx-radio-220) |
 | 2026-12-01 | Only 100s | 0 | [November 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/november-2026-only-100s-with-the-aston-shuffle) |
 | 2026-09-03 | Magic Tape | 0 | [MAGIC TAPE 134](https://soundcloud.com/themagician/magic-tape-134) |
 
 ### Tracklists
 
 <details>
-<summary>2026-12-19 - ERA - ERA 246 - Rebūke Studio Mix (12 tracks)</summary>
+<summary>2026-12-28 - ERA - ERA 247 - Rebūke Studio Mix (12 tracks)</summary>
 
-1. Jay Jay Boy - Spitting These Rhymes (Original Mix) [ARTEMA RECORDINGS] ([Beatport](https://www.beatport.com/search?q=Jay+Jay+Boy+Spitting+These+Rhymes+%28Original+Mix%29+%5BARTEMA+RECORDINGS%5D))
-2. KING A.K.A SAMPLEKING, Alessa Khin, Dikiye Sound - El Dragon (Original Mix) [AFROKHIN] ([Beatport](https://www.beatport.com/search?q=KING+A.K.A+SAMPLEKING%2C+Alessa+Khin%2C+Dikiye+Sound+El+Dragon+%28Original+Mix%29+%5BAFROKHIN%5D))
-3. BOg - Bad Habits (Original Mix) [belonging] ([Beatport](https://www.beatport.com/search?q=BOg+Bad+Habits+%28Original+Mix%29+%5Bbelonging%5D))
-4. Pavel Petrov - Hipodruma 116 (AFFKT Remix) ([Beatport](https://www.beatport.com/search?q=Pavel+Petrov+Hipodruma+116+%28AFFKT+Remix%29))
-5. Johan S, Raffi Habel - Come On Dance (Extended Mix) [Curious Energy Records] ([Beatport](https://www.beatport.com/search?q=Johan+S%2C+Raffi+Habel+Come+On+Dance+%28Extended+Mix%29+%5BCurious+Energy+Records%5D))
-6. Charlie Kemp - Holding You (Original Mix) [Stashed Cutz] ([Beatport](https://www.beatport.com/search?q=Charlie+Kemp+Holding+You+%28Original+Mix%29+%5BStashed+Cutz%5D))
-7. Ethan Ramos - I Wanna Fly (Extended) [Delicious Rebels] ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+I+Wanna+Fly+%28Extended%29+%5BDelicious+Rebels%5D))
-8. Wax Motif, Volac - No Deep (Extended Mix) [Catch & Release] ([Beatport](https://www.beatport.com/search?q=Wax+Motif%2C+Volac+No+Deep+%28Extended+Mix%29+%5BCatch+%26+Release%5D))
-9. Shiino - Escape (Original Mix) [Mooncircles Records] ([Beatport](https://www.beatport.com/search?q=Shiino+Escape+%28Original+Mix%29+%5BMooncircles+Records%5D))
-10. Gustav (BR) - Creative Department (Extended Mix) [Express Lane Records] ([Beatport](https://www.beatport.com/search?q=Gustav+%28BR%29+Creative+Department+%28Extended+Mix%29+%5BExpress+Lane+Records%5D))
-11. Cabizbajo - Wow (Extended Mix) ([Beatport](https://www.beatport.com/search?q=Cabizbajo+Wow+%28Extended+Mix%29))
-12. Wehbba x LUSU - Innerbass [Drumcode] ([Beatport](https://www.beatport.com/search?q=Wehbba+x+LUSU+Innerbass+%5BDrumcode%5D))
+1. Eervwall - Million Time (Original Mix) [Go On Records] ([Beatport](https://www.beatport.com/search?q=Eervwall+Million+Time+%28Original+Mix%29+%5BGo+On+Records%5D))
+2. Vele - When The Sin Was Born (Original Mix) [Whoyostro Black] ([Beatport](https://www.beatport.com/search?q=Vele+When+The+Sin+Was+Born+%28Original+Mix%29+%5BWhoyostro+Black%5D))
+3. Carla Monroe, MistaJam - Born To Be Free (feat. Carla Monroe Extended Mix) [Nervous Records] ([Beatport](https://www.beatport.com/search?q=Carla+Monroe%2C+MistaJam+Born+To+Be+Free+%28feat.+Carla+Monroe+Extended+Mix%29+%5BNervous+Records%5D))
+4. Mattia Palmerston, Pietro Zancan - Peace & Love (Original Mix) [Safe Underground] ([Beatport](https://www.beatport.com/search?q=Mattia+Palmerston%2C+Pietro+Zancan+Peace+%26+Love+%28Original+Mix%29+%5BSafe+Underground%5D))
+5. G.Fernandez - Goodies (Original Mix) [ARTEMA RECORDINGS] ([Beatport](https://www.beatport.com/search?q=G.Fernandez+Goodies+%28Original+Mix%29+%5BARTEMA+RECORDINGS%5D))
+6. Lazout - Got The Sauce (Original Mix) [Flawless Music] ([Beatport](https://www.beatport.com/search?q=Lazout+Got+The+Sauce+%28Original+Mix%29+%5BFlawless+Music%5D))
+7. Eloyco - Look At Me (Original Mix) [ELE MUSIC] ([Beatport](https://www.beatport.com/search?q=Eloyco+Look+At+Me+%28Original+Mix%29+%5BELE+MUSIC%5D))
+8. PRINCE (MZ), Nikoblaizee - Hey Baby (Original Mix) [Platform 7even] ([Beatport](https://www.beatport.com/search?q=PRINCE+%28MZ%29%2C+Nikoblaizee+Hey+Baby+%28Original+Mix%29+%5BPlatform+7even%5D))
+9. Luciano Candia - Lif me Up (Original Mix) [Weirdtracx] ([Beatport](https://www.beatport.com/search?q=Luciano+Candia+Lif+me+Up+%28Original+Mix%29+%5BWeirdtracx%5D))
+10. Nihil Young - Dopamine Injection (Original Mix) [Frequenza] ([Beatport](https://www.beatport.com/search?q=Nihil+Young+Dopamine+Injection+%28Original+Mix%29+%5BFrequenza%5D))
+11. Josh Wink, Argy, Goom Gum - Don't Laugh (Extended Mix) [Nervous Records] ([Beatport](https://www.beatport.com/search?q=Josh+Wink%2C+Argy%2C+Goom+Gum+Don%27t+Laugh+%28Extended+Mix%29+%5BNervous+Records%5D))
+12. Return Fall - Surrender to the Night (Extended Mix) [Palmlands Records] ([Beatport](https://www.beatport.com/search?q=Return+Fall+Surrender+to+the+Night+%28Extended+Mix%29+%5BPalmlands+Records%5D))
 </details>
 
 <details>
-<summary>2026-12-18 - XXX Radio - XXX Radio #219 (0 tracks)</summary>
+<summary>2026-12-24 - XXX Radio - XXX Radio #220 (0 tracks)</summary>
 
 _No tracks indexed yet._
 </details>
@@ -53,6 +53,8 @@ _No tracks indexed yet._
 
 | Release Date | Series | Tracks | Mixtape |
 | --- | --- | ---: | --- |
+| 2026-12-28 | ERA | 12 | [ERA 247 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-247-rebu-ke-studio-mix) |
+| 2026-12-24 | XXX Radio | 0 | [XXX Radio #220](https://soundcloud.com/realmaup/xxx-radio-220) |
 | 2026-12-19 | ERA | 12 | [ERA 246 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-246-rebu-ke-studio-mix) |
 | 2026-12-18 | XXX Radio | 0 | [XXX Radio #219](https://soundcloud.com/realmaup/xxx-radio-219) |
 | 2026-12-14 | ERA | 12 | [ERA 245 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-245-rebu-ke-studio-mix) |
@@ -71,10 +73,31 @@ _No tracks indexed yet._
 | 2026-10-30 | ERA | 12 | [ERA 239 - Rebūke Studio Mix](https://soundcloud.com/rebukemusic/era-239-rebu-ke-studio-mix) |
 | 2026-10-29 | XXX Radio | 0 | [XXX Radio #212](https://soundcloud.com/realmaup/xxx-radio-212) |
 | 2026-10-28 | Only 100s | 0 | [October 2026 - Only 100s with The Aston Shuffle](https://soundcloud.com/itsonly100s/october-2026-only-100s-with-the-aston-shuffle) |
-| 2026-10-26 | ERA | 16 | [ERA 238 - Ethan Ramos Studio Mix](https://soundcloud.com/rebukemusic/era-238-ethan-ramos-studio-mix) |
-| 2026-10-23 | XXX Radio | 0 | [XXX Radio #211](https://soundcloud.com/realmaup/xxx-radio-211) |
 
 ### Tracklists
+
+<details>
+<summary>2026-12-28 - ERA - ERA 247 - Rebūke Studio Mix (12 tracks)</summary>
+
+1. Eervwall - Million Time (Original Mix) [Go On Records] ([Beatport](https://www.beatport.com/search?q=Eervwall+Million+Time+%28Original+Mix%29+%5BGo+On+Records%5D))
+2. Vele - When The Sin Was Born (Original Mix) [Whoyostro Black] ([Beatport](https://www.beatport.com/search?q=Vele+When+The+Sin+Was+Born+%28Original+Mix%29+%5BWhoyostro+Black%5D))
+3. Carla Monroe, MistaJam - Born To Be Free (feat. Carla Monroe Extended Mix) [Nervous Records] ([Beatport](https://www.beatport.com/search?q=Carla+Monroe%2C+MistaJam+Born+To+Be+Free+%28feat.+Carla+Monroe+Extended+Mix%29+%5BNervous+Records%5D))
+4. Mattia Palmerston, Pietro Zancan - Peace & Love (Original Mix) [Safe Underground] ([Beatport](https://www.beatport.com/search?q=Mattia+Palmerston%2C+Pietro+Zancan+Peace+%26+Love+%28Original+Mix%29+%5BSafe+Underground%5D))
+5. G.Fernandez - Goodies (Original Mix) [ARTEMA RECORDINGS] ([Beatport](https://www.beatport.com/search?q=G.Fernandez+Goodies+%28Original+Mix%29+%5BARTEMA+RECORDINGS%5D))
+6. Lazout - Got The Sauce (Original Mix) [Flawless Music] ([Beatport](https://www.beatport.com/search?q=Lazout+Got+The+Sauce+%28Original+Mix%29+%5BFlawless+Music%5D))
+7. Eloyco - Look At Me (Original Mix) [ELE MUSIC] ([Beatport](https://www.beatport.com/search?q=Eloyco+Look+At+Me+%28Original+Mix%29+%5BELE+MUSIC%5D))
+8. PRINCE (MZ), Nikoblaizee - Hey Baby (Original Mix) [Platform 7even] ([Beatport](https://www.beatport.com/search?q=PRINCE+%28MZ%29%2C+Nikoblaizee+Hey+Baby+%28Original+Mix%29+%5BPlatform+7even%5D))
+9. Luciano Candia - Lif me Up (Original Mix) [Weirdtracx] ([Beatport](https://www.beatport.com/search?q=Luciano+Candia+Lif+me+Up+%28Original+Mix%29+%5BWeirdtracx%5D))
+10. Nihil Young - Dopamine Injection (Original Mix) [Frequenza] ([Beatport](https://www.beatport.com/search?q=Nihil+Young+Dopamine+Injection+%28Original+Mix%29+%5BFrequenza%5D))
+11. Josh Wink, Argy, Goom Gum - Don't Laugh (Extended Mix) [Nervous Records] ([Beatport](https://www.beatport.com/search?q=Josh+Wink%2C+Argy%2C+Goom+Gum+Don%27t+Laugh+%28Extended+Mix%29+%5BNervous+Records%5D))
+12. Return Fall - Surrender to the Night (Extended Mix) [Palmlands Records] ([Beatport](https://www.beatport.com/search?q=Return+Fall+Surrender+to+the+Night+%28Extended+Mix%29+%5BPalmlands+Records%5D))
+</details>
+
+<details>
+<summary>2026-12-24 - XXX Radio - XXX Radio #220 (0 tracks)</summary>
+
+_No tracks indexed yet._
+</details>
 
 <details>
 <summary>2026-12-19 - ERA - ERA 246 - Rebūke Studio Mix (12 tracks)</summary>
@@ -270,33 +293,6 @@ _No tracks indexed yet._
 
 <details>
 <summary>2026-10-28 - Only 100s - October 2026 - Only 100s with The Aston Shuffle (0 tracks)</summary>
-
-_No tracks indexed yet._
-</details>
-
-<details>
-<summary>2026-10-26 - ERA - ERA 238 - Ethan Ramos Studio Mix (16 tracks)</summary>
-
-1. Ethan Ramos - I Wanna Fly (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+I+Wanna+Fly+%28Unreleased%29))
-2. Ethan Ramos - Bad Boy (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+Bad+Boy+%28Unreleased%29))
-3. Ethan Ramos - Kick It (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+Kick+It+%28Unreleased%29))
-4. Ethan Ramos - Push It (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+Push+It+%28Unreleased%29))
-5. Ethan Ramos - Sounds In The Air (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+Sounds+In+The+Air+%28Unreleased%29))
-6. Ethan Ramos - Start Rockin’ (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+Start+Rockin%E2%80%99+%28Unreleased%29))
-7. Ethan Ramos - Touch Me (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+Touch+Me+%28Unreleased%29))
-8. Ethan Ramos - Our House (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+Our+House+%28Unreleased%29))
-9. Ethan Ramos - Gangsta (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+Gangsta+%28Unreleased%29))
-10. Ethan Ramos - Free Your Mind (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+Free+Your+Mind+%28Unreleased%29))
-11. Ethan Ramos - Within A Dream (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+Within+A+Dream+%28Unreleased%29))
-12. Ethan Ramos - Lost In Music (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+Lost+In+Music+%28Unreleased%29))
-13. Ethan Ramos - Automatic Love (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+Automatic+Love+%28Unreleased%29))
-14. Ethan Ramos - Good Times (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+Good+Times+%28Unreleased%29))
-15. Ethan Ramos - Take Me High (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+Take+Me+High+%28Unreleased%29))
-16. Ethan Ramos - Obsession (Unreleased) ([Beatport](https://www.beatport.com/search?q=Ethan+Ramos+Obsession+%28Unreleased%29))
-</details>
-
-<details>
-<summary>2026-10-23 - XXX Radio - XXX Radio #211 (0 tracks)</summary>
 
 _No tracks indexed yet._
 </details>
